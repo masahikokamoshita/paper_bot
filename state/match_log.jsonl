@@ -1,4 +1,3 @@
-{"date": "2026-10-12", "topic": "qLDPC符号", "arxiv_id": "2610.12782v1", "keywords": ["quantum LDPC"], "title": "Coset Lifted Product Codes: Constructing Quantum LDPC Codes from Non-Normal Subgroup Actions"}
 {"date": "2026-10-12", "topic": "qLDPC符号", "arxiv_id": "2610.12685v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Fast computational primitives for La-cross qLDPC codes"}
 {"date": "2026-10-12", "topic": "散乱理論", "arxiv_id": "2610.13240v1", "keywords": ["scattering amplitude"], "title": "The origin of amplitude chaos and strings"}
 {"date": "2026-10-12", "topic": "散乱理論", "arxiv_id": "2610.12615v1", "keywords": ["S-matrix"], "title": "The Real EFThedron: A Moment Geometry for the Nonperturbative S-Matrix"}
@@ -2998,3 +2997,4 @@
 {"date": "2026-11-30", "topic": "Berry位相", "arxiv_id": "2611.36238v1", "keywords": ["geometric phase", "Berry curvature"], "title": "Conformal Quantum Geometry Induced by Entanglement"}
 {"date": "2026-11-30", "topic": "リソース推定", "arxiv_id": "2611.36465v1", "keywords": ["T-count", "gate count"], "title": "Fermionic and bosonic synthesis with optimal resource cost"}
 {"date": "2026-11-30", "topic": "リソース推定", "arxiv_id": "2611.35822v1", "keywords": ["gate count"], "title": "Multimodal Generative Quantum Circuit Optimization with Verifier-Guided Reinforcement Learning"}
+{"date": "2026-11-30", "topic": "リソース推定", "arxiv_id": "2611.36465v1", "keywords": ["T-count", "gate count"], "title": "Fermionic and bosonic synthesis with optimal resource cost"}
