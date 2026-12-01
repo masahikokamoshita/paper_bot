@@ -1,14 +1,3 @@
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.17850v1", "keywords": ["cross section"], "title": "Contribution of incomplete fusion to the evaporation residue cross sections in the $^{30}$Si$+^{186}$W reaction"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.17021v1", "keywords": ["cross section"], "title": "Solvent Fluctuations Enable Photoionization of Aqueous Nitrite Microdroplets"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.16968v1", "keywords": ["cross section"], "title": "Self-Interacting Dark Matter: From Particle Physics Theories to Structure Formation Simulations"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.16472v1", "keywords": ["cross section"], "title": "Representation dependence of the neutron-proton kinetic energy in adiabatic deuteron stripping"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.15586v1", "keywords": ["cross section"], "title": "Riemannian Formulation of Sample-Based Quantum Krylov Solvers for Elliptic Problems: Energy-Norm Guarantees and Duct-Flow Applications"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.15214v1", "keywords": ["cross section"], "title": "Transition-Metal Chalcogenide Nanowires: A First-Principles Study of Stability, Electronic Structure, and Mechanical Response"}
-{"date": "2026-10-14", "topic": "散乱理論", "arxiv_id": "2610.15199v1", "keywords": ["cross section"], "title": "The Rényi area law conjecture is false below $α=1$ in high dimensions"}
-{"date": "2026-10-14", "topic": "Berry位相", "arxiv_id": "2610.17464v1", "keywords": ["Berry curvature"], "title": "Imaging the topological sign of a Dirac mass with spin-polarized tunneling"}
-{"date": "2026-10-14", "topic": "リソース推定", "arxiv_id": "2610.17145v1", "keywords": ["resource estimation", "resource estimate"], "title": "On the Computational Complexity of Blind Quantum Machine Learning"}
-{"date": "2026-10-14", "topic": "リソース推定", "arxiv_id": "2610.16379v1", "keywords": ["resource estimation", "resource estimate"], "title": "Benchmarking a randomized quantum algorithm for estimating expectation values of molecular observables"}
-{"date": "2026-10-14", "topic": "リソース推定", "arxiv_id": "2610.18589v1", "keywords": ["T-count", "qubit count"], "title": "$T$-efficient unitary synthesis via block-sparse Hamiltonian simulation"}
 {"date": "2026-10-14", "topic": "リソース推定", "arxiv_id": "2610.18049v1", "keywords": ["gate count"], "title": "Scalable long-distance quantum fan-out gates with reduced resource overhead"}
 {"date": "2026-10-14", "topic": "リソース推定", "arxiv_id": "2610.15083v1", "keywords": ["gate count"], "title": "Generative learning of time series with holographic quantum circuit sampling"}
 {"date": "2026-10-14", "topic": "量子特異値変換", "arxiv_id": "2610.14785v1", "keywords": ["qubitization"], "title": "Classical Communication Helps Single-Shot Quantum Compression"}
@@ -2987,6 +2976,17 @@
 {"date": "2026-12-01", "topic": "散乱理論", "arxiv_id": "2611.41570v1", "keywords": ["cross section"], "title": "Cosmological polytopes are dual to order polytopes"}
 {"date": "2026-12-01", "topic": "散乱理論", "arxiv_id": "2611.41236v1", "keywords": ["cross section"], "title": "New Insights into Indirect Studies of the $α(d,γ){}^{6}\\mathrm{Li}$ Radiative Capture"}
 {"date": "2026-12-01", "topic": "Berry位相", "arxiv_id": "2611.40941v1", "keywords": ["Berry curvature"], "title": "Probing an exceptional-point Jordan chain with heralded photonic textures"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41854v1", "keywords": ["gate count"], "title": "Encoding Gravitational Waves on Quantum Computers"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41818v1", "keywords": ["gate count"], "title": "Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41566v1", "keywords": ["gate count", "qubit count"], "title": "Implications of Sub-Exponential Counting for Quantum Advantage"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41559v1", "keywords": ["gate count"], "title": "Quantum Speedups for Integer Linear Programming"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.39639v1", "keywords": ["gate count"], "title": "Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41752v1", "keywords": ["qubit count"], "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
+{"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.40503v1", "keywords": ["fault-tolerant cost"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
 {"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
 {"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
 {"date": "2026-12-01", "topic": "リソース推定", "arxiv_id": "2611.41854v1", "keywords": ["gate count"], "title": "Encoding Gravitational Waves on Quantum Computers"}
