@@ -1,15 +1,3 @@
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21936v1", "keywords": ["qubitization"], "title": "ZZ-Free bSWAP Gates under Strong Driving in Far-Detuned Fixed-Frequency Transmons"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21853v1", "keywords": ["qubitization"], "title": "Superconducting circuits host two-level systems with lifetimes exceeding one second"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21778v1", "keywords": ["qubitization"], "title": "Same Spectrum, Harder First-Order Training: Phase-Locking in Single- versus Multi-Qubit Re-Uploading Circuits"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21754v1", "keywords": ["qubitization"], "title": "Remote Gottesman-Kitaev-Preskill Entanglement Generation between Trapped Ions"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21714v1", "keywords": ["qubitization"], "title": "Realization Divergence in Multi-Provider Quantum Computing: A Pre-Registered Study of What Survives Measurement"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21435v1", "keywords": ["qubitization"], "title": "Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium architecture and multi-angle flip-chip bonding"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21357v1", "keywords": ["qubitization"], "title": "Stitched surface codes: planar concatenation through GHZ corridors"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21047v1", "keywords": ["qubitization"], "title": "Agent-assisted experimental strategy transfer across quantum processors"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.21000v1", "keywords": ["qubitization"], "title": "monoprop: Scaling Pauli and Majorana propagation via Anticommutation Indices"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.20988v1", "keywords": ["qubitization"], "title": "Classification of quantum states through conserved operators"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.20987v1", "keywords": ["qubitization"], "title": "Practical wavelength selection for quantum-augmented networks over shared optical fiber"}
-{"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.20855v1", "keywords": ["qubitization"], "title": "Perfect and peak state transfer on IBM quantum hardware"}
 {"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.20810v1", "keywords": ["qubitization"], "title": "Syndrome-Resolved Decoding of Qubit Readout Errors"}
 {"date": "2026-10-16", "topic": "量子特異値変換", "arxiv_id": "2610.20670v1", "keywords": ["qubitization"], "title": "Mechanical trisqueezing in circuit quantum acoustodynamics with SNAIL devices"}
 {"date": "2026-10-16", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2610.22207v1", "keywords": ["Trotterization", "Suzuki-Trotter", "product formula"], "title": "Efficient quantum simulation of unitary gates based on atomic ensembles"}
@@ -2986,6 +2974,18 @@
 {"date": "2026-12-02", "topic": "散乱理論", "arxiv_id": "2612.00965v1", "keywords": ["cross section"], "title": "The Value of a Quantum Calculation: Precision, Sample Complexity, and Uncertainty Reduction in Scientific Inference"}
 {"date": "2026-12-02", "topic": "散乱理論", "arxiv_id": "2612.00206v1", "keywords": ["cross section"], "title": "Quantifying the Shadow Ambiguity in Deeply Virtual Compton Scattering"}
 {"date": "2026-12-02", "topic": "散乱理論", "arxiv_id": "2612.00159v1", "keywords": ["cross section"], "title": "Pseudoscalar quarkonium hadroproduction at next-to-next-to-leading order in QCD"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2612.00850v1", "keywords": ["Toffoli count"], "title": "A Framework for Composing Pebbling Strategies in Clean-Ancilla Reversible Synthesis"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41854v1", "keywords": ["gate count"], "title": "Encoding Gravitational Waves on Quantum Computers"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41818v1", "keywords": ["gate count"], "title": "Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41566v1", "keywords": ["gate count", "qubit count"], "title": "Implications of Sub-Exponential Counting for Quantum Advantage"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41559v1", "keywords": ["gate count"], "title": "Quantum Speedups for Integer Linear Programming"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.39639v1", "keywords": ["gate count"], "title": "Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41752v1", "keywords": ["qubit count"], "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
+{"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.40503v1", "keywords": ["fault-tolerant cost"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
 {"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
 {"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
 {"date": "2026-12-02", "topic": "リソース推定", "arxiv_id": "2612.00850v1", "keywords": ["Toffoli count"], "title": "A Framework for Composing Pebbling Strategies in Clean-Ancilla Reversible Synthesis"}
