@@ -1,15 +1,3 @@
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.21782v1", "keywords": ["gate count"], "title": "Quantum-compatible Riemannian conjugate gradient for ground-state preparation"}
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.20791v1", "keywords": ["gate count"], "title": "Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods"}
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.22367v1", "keywords": ["qubit count"], "title": "Discovering state-of-the-art quantum circuits with large language models"}
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.21782v1", "keywords": ["gate count"], "title": "Quantum-compatible Riemannian conjugate gradient for ground-state preparation"}
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.20791v1", "keywords": ["gate count"], "title": "Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods"}
-{"date": "2026-10-18", "topic": "リソース推定", "arxiv_id": "2610.22367v1", "keywords": ["qubit count"], "title": "Discovering state-of-the-art quantum circuits with large language models"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23429v1", "keywords": ["quantum signal processing", "block encoding"], "title": "Cayley access models for matrix functions: reachable class and cost"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23840v1", "keywords": ["qubitization"], "title": "Demonstration of Logical Error Suppression in a Surface Code Memory on a Cloud-Accessible IBM Superconducting Processor"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23810v1", "keywords": ["qubitization"], "title": "Experimental Demonstration of a Balanced Travelling Wave Parametric Amplifier"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23681v1", "keywords": ["qubitization"], "title": "Impact of Irrep Truncations on Quantum Simulations of QCD"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23582v1", "keywords": ["qubitization"], "title": "Improving the estimation of spin-bath parameters via initial correlations and a two-qubit probe"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23507v1", "keywords": ["qubitization"], "title": "Solving Large-Scale Parameter Inference in Controllable Nuclear Fusion via Coherent Ising Machines and Block Coordinate Descent"}
 {"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23415v1", "keywords": ["qubitization"], "title": "ConQUESTA: Topology-Aware Post-Training Structural Pruning of Quantum Neural Networks"}
 {"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23316v1", "keywords": ["qubitization"], "title": "SpinControl: Control Software for Prototyping and Benchmarking of Spin-Qubit Devices and Measurement Protocols"}
 {"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23208v1", "keywords": ["qubitization"], "title": "Exponential-SWAP gate between bosonic motional modes of trapped ions"}
@@ -2994,6 +2982,18 @@
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41566v1", "keywords": ["gate count", "qubit count"], "title": "Implications of Sub-Exponential Counting for Quantum Advantage"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41559v1", "keywords": ["gate count"], "title": "Quantum Speedups for Integer Linear Programming"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.39639v1", "keywords": ["gate count"], "title": "Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41752v1", "keywords": ["qubit count"], "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.40503v1", "keywords": ["fault-tolerant cost"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2612.00850v1", "keywords": ["Toffoli count"], "title": "A Framework for Composing Pebbling Strategies in Clean-Ancilla Reversible Synthesis"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41854v1", "keywords": ["gate count"], "title": "Encoding Gravitational Waves on Quantum Computers"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41818v1", "keywords": ["gate count"], "title": "Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41566v1", "keywords": ["gate count", "qubit count"], "title": "Implications of Sub-Exponential Counting for Quantum Advantage"}
+{"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41559v1", "keywords": ["gate count"], "title": "Quantum Speedups for Integer Linear Programming"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41752v1", "keywords": ["qubit count"], "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
