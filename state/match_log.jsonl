@@ -1,15 +1,3 @@
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23415v1", "keywords": ["qubitization"], "title": "ConQUESTA: Topology-Aware Post-Training Structural Pruning of Quantum Neural Networks"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23316v1", "keywords": ["qubitization"], "title": "SpinControl: Control Software for Prototyping and Benchmarking of Spin-Qubit Devices and Measurement Protocols"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23208v1", "keywords": ["qubitization"], "title": "Exponential-SWAP gate between bosonic motional modes of trapped ions"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23192v1", "keywords": ["qubitization"], "title": "Controlled PROP: Theory and Applications to Quantum Circuits"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23108v1", "keywords": ["qubitization"], "title": "Multiscale Quantum-Classical Simulation of Protein Autoproteolysis in a Million-Atom Membrane Environment"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.23090v1", "keywords": ["qubitization"], "title": "Concrete Functions in Private Simultaneous Quantum Messages: Quantum Advantages and Structural Limitations"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.22966v1", "keywords": ["qubitization"], "title": "Encodings and Node Architecture: Lessons from the Fault-Tolerant Distributed Transversal Fanout"}
-{"date": "2026-10-19", "topic": "量子特異値変換", "arxiv_id": "2610.22710v1", "keywords": ["qubitization"], "title": "Area Theorems for Quantum Error Correction"}
-{"date": "2026-10-19", "topic": "量子化学計算全般", "arxiv_id": "2610.23108v1", "keywords": ["electronic structure"], "title": "Multiscale Quantum-Classical Simulation of Protein Autoproteolysis in a Million-Atom Membrane Environment"}
-{"date": "2026-10-19", "topic": "光量子コンピュータ", "arxiv_id": "2610.22738v1", "keywords": ["photonic quantum computing"], "title": "Programmable Preparation of Topological Entangled States"}
-{"date": "2026-10-19", "topic": "光量子コンピュータ", "arxiv_id": "2610.23654v1", "keywords": ["continuous variable quantum"], "title": "Delta-sigma noise shaping for low-resolution quantization in Gaussian-modulated continuous-variable quantum key distribution"}
-{"date": "2026-10-19", "topic": "量子機械学習", "arxiv_id": "2610.23834v1", "keywords": ["quantum machine learning", "parameterized quantum circuit"], "title": "Task-aligned spectral inductive biases in parameterized quantum circuits"}
 {"date": "2026-10-19", "topic": "量子機械学習", "arxiv_id": "2610.23692v1", "keywords": ["quantum machine learning", "quantum kernel"], "title": "Expressivity of IQP Feature-Map Quantum Kernels via Reproducing Kernel Hilbert Spaces"}
 {"date": "2026-10-19", "topic": "量子機械学習", "arxiv_id": "2610.22691v1", "keywords": ["quantum machine learning", "quantum neural network", "parameterized quantum circuit"], "title": "Quantum-Classical Neural Networks for Solving Lindblad Master Equations"}
 {"date": "2026-10-19", "topic": "量子機械学習", "arxiv_id": "2610.23415v1", "keywords": ["quantum neural network"], "title": "ConQUESTA: Topology-Aware Post-Training Structural Pruning of Quantum Neural Networks"}
@@ -2998,3 +2986,15 @@
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
 {"date": "2026-12-03", "topic": "リソース推定", "arxiv_id": "2611.40503v1", "keywords": ["fault-tolerant cost"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41716v1", "keywords": ["resource estimation", "resource estimate", "space-time volume"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41529v1", "keywords": ["T-count"], "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.00850v1", "keywords": ["Toffoli count"], "title": "A Framework for Composing Pebbling Strategies in Clean-Ancilla Reversible Synthesis"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41854v1", "keywords": ["gate count"], "title": "Encoding Gravitational Waves on Quantum Computers"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41818v1", "keywords": ["gate count"], "title": "Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41566v1", "keywords": ["gate count", "qubit count"], "title": "Implications of Sub-Exponential Counting for Quantum Advantage"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41559v1", "keywords": ["gate count"], "title": "Quantum Speedups for Integer Linear Programming"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41752v1", "keywords": ["qubit count"], "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.41321v1", "keywords": ["ti:logical qubits"], "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.40935v1", "keywords": ["ti:logical qubits"], "title": "Error-tolerant gate set for single-ion logical qubits"}
+{"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2611.40503v1", "keywords": ["fault-tolerant cost"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
