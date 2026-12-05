@@ -1,11 +1,3 @@
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27915v1", "keywords": ["block encoding"], "title": "Sparse block encoding with low subnormalisation for quantum linear solvers on unstructured meshes"}
-{"date": "2026-10-21", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2610.27471v1", "keywords": ["Hamiltonian simulation"], "title": "Engineering \\(XY\\) and \\(ZZ\\) interactions between two remote superconducting qubits via a multimode waveguide"}
-{"date": "2026-10-21", "topic": "光量子コンピュータ", "arxiv_id": "2610.27529v1", "keywords": ["linear optical quantum"], "title": "Collision-aware Bayesian mitigation of photon loss in linear optical quantum circuits"}
-{"date": "2026-10-21", "topic": "光量子コンピュータ", "arxiv_id": "2610.28349v1", "keywords": ["boson sampling"], "title": "CO$Φ$ - COmpiling PHotonics into dIgital quantum circuits"}
-{"date": "2026-10-21", "topic": "光量子コンピュータ", "arxiv_id": "2610.27872v1", "keywords": ["boson sampling"], "title": "Moments of Random Permanents and Hafnians: A Replica Approach"}
-{"date": "2026-10-21", "topic": "実機", "arxiv_id": "2610.27743v1", "keywords": ["superconducting qubit"], "title": "Multimode Parametric Amplifier for K-Band Quantum Measurements"}
-{"date": "2026-10-21", "topic": "実機", "arxiv_id": "2610.27471v1", "keywords": ["superconducting qubit"], "title": "Engineering \\(XY\\) and \\(ZZ\\) interactions between two remote superconducting qubits via a multimode waveguide"}
-{"date": "2026-10-21", "topic": "実機", "arxiv_id": "2610.28453v1", "keywords": ["trapped-ion quantum"], "title": "Quantum Simulation of the Static Yukawa Model via Effective Particles on a Trapped-Ion Quantum Simulator"}
 {"date": "2026-10-21", "topic": "実機", "arxiv_id": "2610.28217v1", "keywords": ["trapped-ion quantum"], "title": "Structured light for addressable two-qubit gates in medium-sized ion crystals: modeling motional and dephasing errors"}
 {"date": "2026-10-21", "topic": "実機", "arxiv_id": "2610.27929v1", "keywords": ["quantum processor"], "title": "Constant-Depth Quantum Barrier Option Pricing via a Static Bivariate Oracle Framework"}
 {"date": "2026-10-21", "topic": "誤り訂正・magic state", "arxiv_id": "2610.27556v1", "keywords": ["magic state", "surface code"], "title": "Hybrid Lattice Surgery between Smooth Boundaries"}
@@ -2990,6 +2982,14 @@
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05984v1", "keywords": ["space-time volume"], "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05937v1", "keywords": ["resource estimation", "resource estimate"], "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.06046v1", "keywords": ["gate count", "qubit count"], "title": "Improved quantum algorithm for factoring integers with Jacobi symbol"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.04550v1", "keywords": ["gate count"], "title": "Minimum Presentations of Real and Complex Clifford Operators"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05447v1", "keywords": ["gate count"], "title": "Gate-Level Implementation of the Quantum Pathwise Lasso"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
 {"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05984v1", "keywords": ["space-time volume"], "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes"}
 {"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05937v1", "keywords": ["resource estimation", "resource estimate"], "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC"}
 {"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.06046v1", "keywords": ["gate count", "qubit count"], "title": "Improved quantum algorithm for factoring integers with Jacobi symbol"}
