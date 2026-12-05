@@ -1,11 +1,3 @@
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27743v1", "keywords": ["qubitization"], "title": "Multimode Parametric Amplifier for K-Band Quantum Measurements"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27639v1", "keywords": ["qubitization"], "title": "Single-photon time qubit: Quantum-vacuum control and complementarity of the arrow of time"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27471v1", "keywords": ["qubitization"], "title": "Engineering \\(XY\\) and \\(ZZ\\) interactions between two remote superconducting qubits via a multimode waveguide"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27404v1", "keywords": ["qubitization"], "title": "Non-Classicality in $tW$ system via negativity and geometric quantum discord"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27335v1", "keywords": ["qubitization"], "title": "Shot Allocation Strategies in Debugging Quantum Circuits"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27260v1", "keywords": ["qubitization"], "title": "Optimal four-copy detection of the three-tangle and its fault-tolerant cost"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27137v1", "keywords": ["qubitization"], "title": "Active isolation of transmon readout with a tunable inductive bridge"}
-{"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27080v1", "keywords": ["qubitization"], "title": "Rényi multi-entropy of graph states and the $n -> 1$ limit"}
 {"date": "2026-10-21", "topic": "量子特異値変換", "arxiv_id": "2610.27915v1", "keywords": ["block encoding"], "title": "Sparse block encoding with low subnormalisation for quantum linear solvers on unstructured meshes"}
 {"date": "2026-10-21", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2610.27471v1", "keywords": ["Hamiltonian simulation"], "title": "Engineering \\(XY\\) and \\(ZZ\\) interactions between two remote superconducting qubits via a multimode waveguide"}
 {"date": "2026-10-21", "topic": "光量子コンピュータ", "arxiv_id": "2610.27529v1", "keywords": ["linear optical quantum"], "title": "Collision-aware Bayesian mitigation of photon loss in linear optical quantum circuits"}
@@ -2998,3 +2990,11 @@
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
 {"date": "2026-12-04", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05984v1", "keywords": ["space-time volume"], "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05937v1", "keywords": ["resource estimation", "resource estimate"], "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.06046v1", "keywords": ["gate count", "qubit count"], "title": "Improved quantum algorithm for factoring integers with Jacobi symbol"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.04550v1", "keywords": ["gate count"], "title": "Minimum Presentations of Real and Complex Clifford Operators"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05447v1", "keywords": ["gate count"], "title": "Gate-Level Implementation of the Quantum Pathwise Lasso"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
+{"date": "2026-12-05", "topic": "リソース推定", "arxiv_id": "2612.03014v1", "keywords": ["gate count"], "title": "A linear-size, logarithmic-depth quantum constant adder with one dirty ancilla"}
