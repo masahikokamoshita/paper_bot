@@ -1,9 +1,3 @@
-{"date": "2026-10-22", "topic": "量子特異値変換", "arxiv_id": "2610.28749v1", "keywords": ["qubitization"], "title": "Bias-Preserving Entanglement of Kerr-Cat Qubits with an ATS Coupler"}
-{"date": "2026-10-22", "topic": "量子特異値変換", "arxiv_id": "2610.28748v1", "keywords": ["qubitization"], "title": "CoDecoder: Make Quantum Decoders Up to 100x Faster and Even More Accurate"}
-{"date": "2026-10-22", "topic": "量子特異値変換", "arxiv_id": "2610.28737v1", "keywords": ["qubitization"], "title": "Local Clifford equivalence to CSS codes: Polynomial-time classification and conversion"}
-{"date": "2026-10-22", "topic": "量子化学計算全般", "arxiv_id": "2610.29779v1", "keywords": ["quantum chemistry", "electronic structure", "variational quantum eigensolver"], "title": "Mamba Quantum Eigensolver (MQE): A Selective State Space Model for Scalable Ground State Simulations in Quantum Chemistry"}
-{"date": "2026-10-22", "topic": "量子化学計算全般", "arxiv_id": "2610.29111v1", "keywords": ["electronic structure"], "title": "SU(2)-Equivariant Spinor Message Passing for Molecular Magnetism"}
-{"date": "2026-10-22", "topic": "量子化学計算全般", "arxiv_id": "2610.29035v1", "keywords": ["ground state energy"], "title": "Optimization versus fair sampling in quantum annealing: An exactly characterized frustrated Ising benchmark"}
 {"date": "2026-10-22", "topic": "量子機械学習", "arxiv_id": "2610.29186v1", "keywords": ["quantum kernel"], "title": "Readout Dependent Parameter Identifiability of Quantum Kernels"}
 {"date": "2026-10-22", "topic": "実機", "arxiv_id": "2610.29986v1", "keywords": ["superconducting qubit", "quantum processor"], "title": "Meter-scale quantum interconnects between large quantum processors"}
 {"date": "2026-10-22", "topic": "実機", "arxiv_id": "2610.30056v1", "keywords": ["quantum processor"], "title": "High-fidelity and robust controlled-Z gates for superconducting transmon qubits. I. Intrinsic errors and decoherence"}
@@ -2995,6 +2989,12 @@
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05937v1", "keywords": ["resource estimation", "resource estimate"], "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC"}
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.06046v1", "keywords": ["gate count", "qubit count"], "title": "Improved quantum algorithm for factoring integers with Jacobi symbol"}
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.04550v1", "keywords": ["gate count"], "title": "Minimum Presentations of Real and Complex Clifford Operators"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05447v1", "keywords": ["gate count"], "title": "Gate-Level Implementation of the Quantum Pathwise Lasso"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05984v1", "keywords": ["space-time volume"], "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05937v1", "keywords": ["resource estimation", "resource estimate"], "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC"}
+{"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.06046v1", "keywords": ["gate count", "qubit count"], "title": "Improved quantum algorithm for factoring integers with Jacobi symbol"}
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05447v1", "keywords": ["gate count"], "title": "Gate-Level Implementation of the Quantum Pathwise Lasso"}
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05814v1", "keywords": ["gate count"], "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method"}
 {"date": "2026-12-06", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
