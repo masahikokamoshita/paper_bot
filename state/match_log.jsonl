@@ -1,7 +1,3 @@
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.28057v1", "keywords": ["gate count", "qubit count"], "title": "Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.31591v1", "keywords": ["qubit count"], "title": "Screening strongly correlated materials in solid oxide cells with quantum simulation"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.31393v1", "keywords": ["qubit count"], "title": "Qubits Are Not Enough: Deflation and Measurement Limits in Variational Quantum Modal Analysis"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.28993v1", "keywords": ["qubit count"], "title": "Digital Quantum Simulation of Dynamics in Interacting Fields"}
 {"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
 {"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.27260v1", "keywords": ["resource estimation", "resource estimate", "fault-tolerant cost"], "title": "Optimal four-copy detection of the three-tangle and its fault-tolerant cost"}
 {"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
@@ -2998,3 +2994,7 @@
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.05710v1", "keywords": ["gate count"], "title": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps"}
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.05447v1", "keywords": ["gate count"], "title": "Gate-Level Implementation of the Quantum Pathwise Lasso"}
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.05984v1", "keywords": ["space-time volume"], "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes"}
+{"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.06602v1", "keywords": ["T-count", "space-time volume"], "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization"}
+{"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.07454v1", "keywords": ["resource estimation", "resource estimate"], "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays"}
+{"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.07146v1", "keywords": ["gate count"], "title": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics"}
+{"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.06541v1", "keywords": ["gate count"], "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation"}
