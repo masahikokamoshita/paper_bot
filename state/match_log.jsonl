@@ -1,26 +1,3 @@
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.27260v1", "keywords": ["resource estimation", "resource estimate", "fault-tolerant cost"], "title": "Optimal four-copy detection of the three-tangle and its fault-tolerant cost"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.28057v1", "keywords": ["gate count", "qubit count"], "title": "Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.31591v1", "keywords": ["qubit count"], "title": "Screening strongly correlated materials in solid oxide cells with quantum simulation"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.31393v1", "keywords": ["qubit count"], "title": "Qubits Are Not Enough: Deflation and Measurement Limits in Variational Quantum Modal Analysis"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.28993v1", "keywords": ["qubit count"], "title": "Digital Quantum Simulation of Dynamics in Interacting Fields"}
-{"date": "2026-10-23", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.28057v1", "keywords": ["gate count", "qubit count"], "title": "Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31591v1", "keywords": ["qubit count"], "title": "Screening strongly correlated materials in solid oxide cells with quantum simulation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31393v1", "keywords": ["qubit count"], "title": "Qubits Are Not Enough: Deflation and Measurement Limits in Variational Quantum Modal Analysis"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.28993v1", "keywords": ["qubit count"], "title": "Digital Quantum Simulation of Dynamics in Interacting Fields"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.28057v1", "keywords": ["gate count", "qubit count"], "title": "Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31591v1", "keywords": ["qubit count"], "title": "Screening strongly correlated materials in solid oxide cells with quantum simulation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31393v1", "keywords": ["qubit count"], "title": "Qubits Are Not Enough: Deflation and Measurement Limits in Variational Quantum Modal Analysis"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.28993v1", "keywords": ["qubit count"], "title": "Digital Quantum Simulation of Dynamics in Interacting Fields"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31591v1", "keywords": ["qubit count"], "title": "Screening strongly correlated materials in solid oxide cells with quantum simulation"}
-{"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.31393v1", "keywords": ["qubit count"], "title": "Qubits Are Not Enough: Deflation and Measurement Limits in Variational Quantum Modal Analysis"}
 {"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.28993v1", "keywords": ["qubit count"], "title": "Digital Quantum Simulation of Dynamics in Interacting Fields"}
 {"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30747v1", "keywords": ["space-time volume"], "title": "Demand-Driven Routing Space for Lattice-Surgery Compilation"}
 {"date": "2026-10-24", "topic": "リソース推定", "arxiv_id": "2610.30315v1", "keywords": ["gate count"], "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation"}
@@ -2998,3 +2975,26 @@
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.07454v1", "keywords": ["resource estimation", "resource estimate"], "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays"}
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.07146v1", "keywords": ["gate count"], "title": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics"}
 {"date": "2026-12-07", "topic": "リソース推定", "arxiv_id": "2612.06541v1", "keywords": ["gate count"], "title": "VQuEST: A Benchmarking Protocol for Optimizing Quantum Circuit Compilation"}
+{"date": "2026-12-08", "topic": "量子位相推定", "arxiv_id": "2612.08831v1", "keywords": ["quantum phase estimation"], "title": "Experimental evaluation of quantum physically unclonable functions on cloud-accessible quantum processors"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08381v1", "keywords": ["qubitization"], "title": "Long-time variational quantum simulation"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08202v1", "keywords": ["qubitization"], "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08931v1", "keywords": ["qubitization"], "title": "Implementation freedom in non-Hermitian quantum sensing"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08831v1", "keywords": ["qubitization"], "title": "Experimental evaluation of quantum physically unclonable functions on cloud-accessible quantum processors"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08764v1", "keywords": ["qubitization"], "title": "Wielding Quantum Circuits"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08274v1", "keywords": ["qubitization"], "title": "Robust single-shot parity measurement of a bosonic mode"}
+{"date": "2026-12-08", "topic": "量子特異値変換", "arxiv_id": "2612.08241v1", "keywords": ["qubitization"], "title": "Similar Correlations, Different Physics: Quantum Mixed Models and Optimal Quantum Predictions"}
+{"date": "2026-12-08", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2612.09114v1", "keywords": ["Hamiltonian simulation", "Trotterization"], "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"}
+{"date": "2026-12-08", "topic": "光量子コンピュータ", "arxiv_id": "2612.08366v1", "keywords": ["continuous variable quantum"], "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks"}
+{"date": "2026-12-08", "topic": "量子機械学習", "arxiv_id": "2612.08366v1", "keywords": ["quantum neural network"], "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks"}
+{"date": "2026-12-08", "topic": "実機", "arxiv_id": "2612.08831v1", "keywords": ["quantum processor"], "title": "Experimental evaluation of quantum physically unclonable functions on cloud-accessible quantum processors"}
+{"date": "2026-12-08", "topic": "誤り訂正・magic state", "arxiv_id": "2612.08202v1", "keywords": ["magic state", "surface code"], "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks"}
+{"date": "2026-12-08", "topic": "誤り訂正・magic state", "arxiv_id": "2612.08578v1", "keywords": ["quantum error correction", "surface code"], "title": "Classical Communication Area Laws and Rate-Exponent Trade-offs in Modular Quantum Error Correction"}
+{"date": "2026-12-08", "topic": "誤り訂正・magic state", "arxiv_id": "2612.08566v1", "keywords": ["quantum error correction"], "title": "ChatQEC: An Assistant for Quantum Error Correction with Cited Answers, Simulations, and Hardware Runs"}
+{"date": "2026-12-08", "topic": "誤り訂正・magic state", "arxiv_id": "2612.09114v1", "keywords": ["magic state", "fault-tolerant quantum computation"], "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"}
+{"date": "2026-12-08", "topic": "散乱理論", "arxiv_id": "2612.08875v1", "keywords": ["scattering amplitude", "S-matrix"], "title": "Complex momentum representation for nuclear reactions with complex optical potentials"}
+{"date": "2026-12-08", "topic": "散乱理論", "arxiv_id": "2612.09045v1", "keywords": ["cross section"], "title": "The transversely polarized Drell-Yan process at next-to-next-to-leading order in QCD"}
+{"date": "2026-12-08", "topic": "散乱理論", "arxiv_id": "2612.08856v1", "keywords": ["cross section"], "title": "Multipole Collapse to Closed-Form Collinear Auger Cross Sections in $LS$, $LSJ$, and Hybrid $LS/LSJ$ Coupling"}
+{"date": "2026-12-08", "topic": "Berry位相", "arxiv_id": "2612.08571v1", "keywords": ["Berry curvature"], "title": "Non-commutativity in a Berry-curvature quantum dot: Side jumps, chiral selection, and quantum speed limits"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.07454v1", "keywords": ["resource estimation", "resource estimate"], "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.07146v1", "keywords": ["gate count"], "title": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.09114v1", "keywords": ["space-time volume"], "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"}
