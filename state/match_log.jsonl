@@ -1,11 +1,3 @@
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34492v1", "keywords": ["qubitization"], "title": "Wave Is All You Need: A Quantum Language Model Based on Fully Connected Quantum Boltzmann Machine"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34486v1", "keywords": ["qubitization"], "title": "QQLink: A Declarative Framework for Multi-QPU Quantum Workflow Orchestration"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34485v1", "keywords": ["qubitization"], "title": "Real-Time Correlation of Relaxation, Dephasing, and Two-level System Dynamics in Transmon Qubits"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34446v1", "keywords": ["qubitization"], "title": "Ancilla-free optimal quantum adder"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34411v1", "keywords": ["qubitization"], "title": "Bosonic Loss Codes with Bounded Occupation"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34399v1", "keywords": ["qubitization"], "title": "Pauli-ball discrepancy and stability of quantum codes"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34322v1", "keywords": ["qubitization"], "title": "Two-qubit binegativity can increase under local amplitude damping"}
-{"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34257v1", "keywords": ["qubitization"], "title": "Minimal ancilla for boosting type-I photonic fusion"}
 {"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34143v1", "keywords": ["qubitization"], "title": "Feasibility of Distributed Fault-Tolerant Quantum Computing: From Quantum Links to Algorithms"}
 {"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.34055v1", "keywords": ["qubitization"], "title": "Quantum neuroplastic learning for time-series processing"}
 {"date": "2026-10-27", "topic": "量子特異値変換", "arxiv_id": "2610.33848v1", "keywords": ["qubitization"], "title": "Helstrom geometry with time-dependent spectral calibration"}
@@ -2991,6 +2983,14 @@
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.09114v1", "keywords": ["space-time volume"], "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"}
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.11020v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "qubit count"], "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces"}
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.07454v1", "keywords": ["resource estimation", "resource estimate"], "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.10263v1", "keywords": ["T-count"], "title": "Tight Bounds for Magic T-State Preparation"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.09815v1", "keywords": ["gate count"], "title": "Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.09592v1", "keywords": ["gate count"], "title": "Polynomial and almost-linear light cones in lattice $φ^4$ systems"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.09114v1", "keywords": ["space-time volume"], "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"}
+{"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.11020v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "qubit count"], "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces"}
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.10263v1", "keywords": ["T-count"], "title": "Tight Bounds for Magic T-State Preparation"}
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
 {"date": "2026-12-08", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
