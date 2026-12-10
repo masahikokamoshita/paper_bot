@@ -1,12 +1,3 @@
-{"date": "2026-10-30", "topic": "光量子コンピュータ", "arxiv_id": "2610.40155v1", "keywords": ["continuous variable quantum"], "title": "Reversible photorefractive attack in continuous-variable quantum key distribution"}
-{"date": "2026-10-30", "topic": "光量子コンピュータ", "arxiv_id": "2610.40141v1", "keywords": ["continuous variable quantum"], "title": "Distributed Inner-Product Estimation for Continuous-Variable Quantum States"}
-{"date": "2026-10-30", "topic": "光量子コンピュータ", "arxiv_id": "2610.39912v1", "keywords": ["continuous variable quantum"], "title": "Distributed Inner Product Estimation of Continuous-Variable Quantum States"}
-{"date": "2026-10-30", "topic": "光量子コンピュータ", "arxiv_id": "2610.39208v1", "keywords": ["continuous variable quantum"], "title": "Force Sensing in a Recoverable Bosonic Quantum Memory"}
-{"date": "2026-10-30", "topic": "光量子コンピュータ", "arxiv_id": "2610.38048v1", "keywords": ["continuous variable quantum"], "title": "Continuous variable quantum key distribution through a fading channel with minimal information leakage"}
-{"date": "2026-10-30", "topic": "量子機械学習", "arxiv_id": "2610.39350v1", "keywords": ["quantum machine learning", "quantum kernel"], "title": "Provably efficient experimental classification of quantum data with quantum kernels"}
-{"date": "2026-10-30", "topic": "量子機械学習", "arxiv_id": "2610.39847v1", "keywords": ["quantum neural network"], "title": "Digital-Analog Quantum Neural Network with Long-Range Interactions"}
-{"date": "2026-10-30", "topic": "量子機械学習", "arxiv_id": "2610.38572v1", "keywords": ["parameterized quantum circuit"], "title": "Learning Grover mixers for constrained optimization"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.40638v1", "keywords": ["superconducting qubit"], "title": "Entanglement diagnostics of stochastic-resetting steady states: theory and measurement on superconducting qubits"}
 {"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38635v1", "keywords": ["superconducting qubit"], "title": "Quantum Gate Engineering in Superconducting NISQ Platforms: Experimental Methods and Emerging Directions"}
 {"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.40642v1", "keywords": ["trapped-ion quantum"], "title": "Comparison of entangling strategies for unitary synthesis"}
 {"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.39067v1", "keywords": ["trapped-ion quantum"], "title": "Individually Addressed Logical Pauli Measurements by QLDPC Surgery on a Trapped Ion Quantum Computer"}
@@ -2996,5 +2987,14 @@
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.09815v1", "keywords": ["gate count"], "title": "Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.11020v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "qubit count"], "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.13839v1", "keywords": ["T-count"], "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.13434v1", "keywords": ["T-count"], "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10263v1", "keywords": ["T-count"], "title": "Tight Bounds for Magic T-State Preparation"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.15363v1", "keywords": ["gate count"], "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
+{"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
