@@ -1,12 +1,3 @@
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38635v1", "keywords": ["superconducting qubit"], "title": "Quantum Gate Engineering in Superconducting NISQ Platforms: Experimental Methods and Emerging Directions"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.40642v1", "keywords": ["trapped-ion quantum"], "title": "Comparison of entangling strategies for unitary synthesis"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.39067v1", "keywords": ["trapped-ion quantum"], "title": "Individually Addressed Logical Pauli Measurements by QLDPC Surgery on a Trapped Ion Quantum Computer"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38803v1", "keywords": ["quantum processor"], "title": "Generalized Mean-Field Ising Model as a Benchmark Family with Exact Solutions"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38704v1", "keywords": ["quantum processor"], "title": "Gravitational anomaly spectroscopy of a Kitaev spin liquid"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38701v1", "keywords": ["quantum processor"], "title": "Sample-Based Quantum Diagonalization for Variable Molecular Geometries"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.38148v1", "keywords": ["quantum processor"], "title": "Experimental Observation of Error-Resilience Phase Transition on Superconducting Quantum Processor"}
-{"date": "2026-10-30", "topic": "実機", "arxiv_id": "2610.37793v1", "keywords": ["quantum processor"], "title": "Parity-Resolved Many-Body Kinetics of a Topological Qubit under Nonequilibrium Phonon Pulses"}
-{"date": "2026-10-30", "topic": "誤り訂正・magic state", "arxiv_id": "2610.40490v1", "keywords": ["quantum error correction", "fault-tolerant quantum computation"], "title": "Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes"}
 {"date": "2026-10-30", "topic": "誤り訂正・magic state", "arxiv_id": "2610.40357v1", "keywords": ["quantum error correction"], "title": "Subsystem Spacetime Code"}
 {"date": "2026-10-30", "topic": "誤り訂正・magic state", "arxiv_id": "2610.39208v1", "keywords": ["quantum error correction"], "title": "Force Sensing in a Recoverable Bosonic Quantum Memory"}
 {"date": "2026-10-30", "topic": "誤り訂正・magic state", "arxiv_id": "2610.37791v1", "keywords": ["quantum error correction"], "title": "Topological Quantum Error-Correcting Thresholds of a Symmetry-Enriched Toric Code"}
@@ -2998,3 +2989,12 @@
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
 {"date": "2026-12-10", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.11020v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "qubit count"], "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.13839v1", "keywords": ["T-count"], "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.13434v1", "keywords": ["T-count"], "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.10263v1", "keywords": ["T-count"], "title": "Tight Bounds for Magic T-State Preparation"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.15363v1", "keywords": ["gate count"], "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.10810v1", "keywords": ["gate count"], "title": "Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
