@@ -1,16 +1,3 @@
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41608v1", "keywords": ["qubitization"], "title": "Quantum Bernstein--Kolmogorov--Arnold approximation"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41542v1", "keywords": ["qubitization"], "title": "Symmetries and model reduction in a $\\cos 2\\varphi$ transmon qubit"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41431v1", "keywords": ["qubitization", "block encoding"], "title": "oracq: A Modular Framework for Implementing and Analyzing Quantum Scientific Computing Algorithms"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41413v1", "keywords": ["qubitization"], "title": "Real-time BP decoding of a high-rate QEC code"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41404v1", "keywords": ["qubitization"], "title": "Helper-assisted quantum sensing with low dressed-state leakage"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41268v1", "keywords": ["qubitization"], "title": "Testing hardware quantum machine learning claims with a null circuit: fill prediction on Binance futures with 129 qubits of an IBM Heron processor"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41121v1", "keywords": ["qubitization"], "title": "Entangled Measurement Outcomes for Optimal Postselection in Quantum Batteries"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41120v1", "keywords": ["qubitization"], "title": "Quantum Vehicle Routing Problem: a smart initialization strategy for ill-conditioned optimization landscapes"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41017v1", "keywords": ["qubitization"], "title": "Preparation of a Laughlin-like fractional Chern insulator on a superconducting quantum processor"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.40988v1", "keywords": ["qubitization"], "title": "Variational Programs with Open Clocks"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.40886v1", "keywords": ["qubitization"], "title": "Clifford synthesis is NP-complete"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.40851v1", "keywords": ["qubitization"], "title": "Benchmarking One-Dimensional Quantum Lattice Boltzmann Methods on Quantum Hardware"}
-{"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.40840v1", "keywords": ["qubitization"], "title": "Electronic-Structure-Informed Many-Body Encoding for Quantum Machine Learning"}
 {"date": "2026-11-02", "topic": "量子特異値変換", "arxiv_id": "2610.41180v1", "keywords": ["block encoding"], "title": "Quantum query complexity of Hurwitz stability testing"}
 {"date": "2026-11-02", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2610.41708v1", "keywords": ["Trotterization"], "title": "Extending Sample-based Quantum Diagonalization to Systems of Linear Equations"}
 {"date": "2026-11-02", "topic": "QSCI(SQD)", "arxiv_id": "2610.41957v1", "keywords": ["quantum-selected configuration interaction", "sample-based quantum diagonalization"], "title": "GENIE: learned quantum circuits as embedding impurity solvers, and why compactness, not correlation strength, decides when they work"}
@@ -2998,3 +2985,16 @@
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16533v1", "keywords": ["qubit count"], "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness"}
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.10464v1", "keywords": ["ti:logical qubits"], "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.17325v1", "keywords": ["resource estimation", "resource estimate"], "title": "An efficient quantum Fourier transform over the symmetric group"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16840v1", "keywords": ["resource estimation", "resource estimate"], "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16497v1", "keywords": ["T-count"], "title": "Extensive robust magic cost of controlled-Clifford gates"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16042v1", "keywords": ["T-count"], "title": "A magic-based black hole decoder"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.13839v1", "keywords": ["T-count"], "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.13434v1", "keywords": ["T-count"], "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.15947v1", "keywords": ["gate count"], "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.15363v1", "keywords": ["gate count"], "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.11332v1", "keywords": ["gate count"], "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16818v1", "keywords": ["qubit count"], "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16733v1", "keywords": ["qubit count"], "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16533v1", "keywords": ["qubit count"], "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness"}
+{"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
