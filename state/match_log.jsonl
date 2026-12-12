@@ -1,15 +1,3 @@
-{"date": "2026-11-02", "topic": "誤り訂正・magic state", "arxiv_id": "2610.41528v1", "keywords": ["quantum error correction", "fault-tolerant quantum computation"], "title": "FaultScope: A software package for fast error attribution in quantum error correction"}
-{"date": "2026-11-02", "topic": "誤り訂正・magic state", "arxiv_id": "2610.41517v1", "keywords": ["fault-tolerant quantum computation"], "title": "eCAS: An Orbital Embedding Method for Quantum Computing"}
-{"date": "2026-11-02", "topic": "qLDPC符号", "arxiv_id": "2610.41398v1", "keywords": ["quantum LDPC", "low-density parity-check code"], "title": "Distilling Knowledge from Search: Decoder Model Factory for Quantum LDPC Codes"}
-{"date": "2026-11-02", "topic": "qLDPC符号", "arxiv_id": "2610.41413v1", "keywords": ["qLDPC"], "title": "Real-time BP decoding of a high-rate QEC code"}
-{"date": "2026-11-02", "topic": "散乱理論", "arxiv_id": "2610.41281v1", "keywords": ["scattering amplitude"], "title": "Light-Transformed Carrollian OPEs and the Four-Gluon Spectral Bootstrap"}
-{"date": "2026-11-02", "topic": "散乱理論", "arxiv_id": "2610.40764v1", "keywords": ["S-matrix"], "title": "Guaranteed Slater Conditions for the Numerical Conformal Bootstrap: Fixing Instabilities in SDPB, Navigator Methods, and Skydiving"}
-{"date": "2026-11-02", "topic": "散乱理論", "arxiv_id": "2610.41026v1", "keywords": ["electron scattering", "cross section"], "title": "Electron Scattering with ASTRA: Helium and Molecular Hydrogen"}
-{"date": "2026-11-02", "topic": "散乱理論", "arxiv_id": "2610.40912v1", "keywords": ["electron scattering", "cross section"], "title": "Incorporating deep neural networks into lepton-nucleus interaction modeling"}
-{"date": "2026-11-02", "topic": "散乱理論", "arxiv_id": "2610.40953v1", "keywords": ["cross section"], "title": "Variational surface matching for multichannel molecular photoionization"}
-{"date": "2026-11-02", "topic": "Berry位相", "arxiv_id": "2610.41138v1", "keywords": ["Berry phase"], "title": "Induced Lorentzian geometry from the fermionic quantum metric"}
-{"date": "2026-11-02", "topic": "リソース推定", "arxiv_id": "2610.40851v1", "keywords": ["gate count"], "title": "Benchmarking One-Dimensional Quantum Lattice Boltzmann Methods on Quantum Hardware"}
-{"date": "2026-11-02", "topic": "リソース推定", "arxiv_id": "2610.39600v1", "keywords": ["gate count"], "title": "Probabilistic imaginary-time evolution via compiled diagonal representations"}
 {"date": "2026-11-02", "topic": "リソース推定", "arxiv_id": "2610.40851v1", "keywords": ["gate count"], "title": "Benchmarking One-Dimensional Quantum Lattice Boltzmann Methods on Quantum Hardware"}
 {"date": "2026-11-02", "topic": "リソース推定", "arxiv_id": "2610.39600v1", "keywords": ["gate count"], "title": "Probabilistic imaginary-time evolution via compiled diagonal representations"}
 {"date": "2026-11-02", "topic": "リソース推定", "arxiv_id": "2610.40851v1", "keywords": ["gate count"], "title": "Benchmarking One-Dimensional Quantum Lattice Boltzmann Methods on Quantum Hardware"}
@@ -2986,6 +2974,18 @@
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16733v1", "keywords": ["qubit count"], "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles"}
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.16533v1", "keywords": ["qubit count"], "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness"}
 {"date": "2026-12-11", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.17325v1", "keywords": ["resource estimation", "resource estimate"], "title": "An efficient quantum Fourier transform over the symmetric group"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16840v1", "keywords": ["resource estimation", "resource estimate"], "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16497v1", "keywords": ["T-count"], "title": "Extensive robust magic cost of controlled-Clifford gates"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16042v1", "keywords": ["T-count"], "title": "A magic-based black hole decoder"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.13839v1", "keywords": ["T-count"], "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.13434v1", "keywords": ["T-count"], "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.15947v1", "keywords": ["gate count"], "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.15363v1", "keywords": ["gate count"], "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16818v1", "keywords": ["qubit count"], "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16733v1", "keywords": ["qubit count"], "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16533v1", "keywords": ["qubit count"], "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness"}
+{"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.14749v1", "keywords": ["qubit count"], "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability"}
 {"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.17325v1", "keywords": ["resource estimation", "resource estimate"], "title": "An efficient quantum Fourier transform over the symmetric group"}
 {"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16840v1", "keywords": ["resource estimation", "resource estimate"], "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery"}
 {"date": "2026-12-12", "topic": "リソース推定", "arxiv_id": "2612.16497v1", "keywords": ["T-count"], "title": "Extensive robust magic cost of controlled-Clifford gates"}
