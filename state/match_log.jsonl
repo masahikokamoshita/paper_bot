@@ -1,8 +1,3 @@
-{"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.03792v1", "keywords": ["scattering amplitude", "S-matrix"], "title": "A Sojourn Through $c=1$ String Theory"}
-{"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.00864v1", "keywords": ["scattering amplitude"], "title": "From MHV Gravity Amplitudes and Hodges map to Pentad Varieties"}
-{"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.03969v1", "keywords": ["S-matrix"], "title": "Parametrization of unitary matrices, parametrizing the symmetric $S$ matrix and the $NN$ $S$ matrix above the inelastic threshold"}
-{"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.03783v1", "keywords": ["S-matrix"], "title": "GUT Color-Triplet Around the Corner: The Story of an Overlooked Lightness"}
-{"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.03751v1", "keywords": ["electron scattering"], "title": "Electroweak Constraints on Nuclear Neutron Distributions and the Low-Energy Weak Mixing Angle"}
 {"date": "2026-11-04", "topic": "散乱理論", "arxiv_id": "2611.04430v1", "keywords": ["cross section"], "title": "Modeling fragmentation of $^{20}$Ne nuclei at the LHC"}
 {"date": "2026-11-04", "topic": "リソース推定", "arxiv_id": "2611.03207v2", "keywords": ["resource estimation", "resource estimate"], "title": "Spin SYK-dot chains: entanglement bound and resource estimates towards a quantum advantage"}
 {"date": "2026-11-04", "topic": "リソース推定", "arxiv_id": "2611.00751v1", "keywords": ["resource estimation", "resource estimate"], "title": "Quantum algorithm for weakly correlated molecular electronic ground states with sub-quintic scaling in the system size"}
@@ -2997,4 +2992,9 @@
 {"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.16818v1", "keywords": ["qubit count"], "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action"}
 {"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.16733v1", "keywords": ["qubit count"], "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles"}
 {"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.16533v2", "keywords": ["qubit count"], "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness"}
+{"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.18734v1", "keywords": ["space-time volume"], "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code"}
+{"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.17325v1", "keywords": ["resource estimation", "resource estimate"], "title": "An efficient quantum Fourier transform over the symmetric group"}
+{"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.17988v1", "keywords": ["gate count"], "title": "Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation"}
+{"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.17727v1", "keywords": ["gate count"], "title": "An efficient quantum Fourier transform over $SU(2)$"}
+{"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.17940v1", "keywords": ["qubit count"], "title": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits"}
 {"date": "2026-12-14", "topic": "リソース推定", "arxiv_id": "2612.18734v1", "keywords": ["space-time volume"], "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code"}
