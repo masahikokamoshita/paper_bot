@@ -1,8 +1,3 @@
-{"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08161v1", "keywords": ["fault-tolerant cost"], "title": "Primitive Quantum Gates for an $SU(3)$ Discrete Subgroup: $Σ(216\\times3)$"}
-{"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08247v1", "keywords": ["resource estimation", "resource estimate"], "title": "Certifying quantum code and circuit distances at scale"}
-{"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08310v1", "keywords": ["gate count"], "title": "Recovery gates as a resource in repetition-code process tomography: exhaustive gate-optimal designs for three, five and seven qubits"}
-{"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.06651v1", "keywords": ["gate count"], "title": "Efficient quantum ultraspherical transform and a well-conditioned quantum spectral method"}
-{"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08161v1", "keywords": ["fault-tolerant cost"], "title": "Primitive Quantum Gates for an $SU(3)$ Discrete Subgroup: $Σ(216\\times3)$"}
 {"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08247v1", "keywords": ["resource estimation", "resource estimate"], "title": "Certifying quantum code and circuit distances at scale"}
 {"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08310v1", "keywords": ["gate count"], "title": "Recovery gates as a resource in repetition-code process tomography: exhaustive gate-optimal designs for three, five and seven qubits"}
 {"date": "2026-11-08", "topic": "リソース推定", "arxiv_id": "2611.08161v1", "keywords": ["fault-tolerant cost"], "title": "Primitive Quantum Gates for an $SU(3)$ Discrete Subgroup: $Σ(216\\times3)$"}
@@ -2998,3 +2993,8 @@
 {"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.20597v1", "keywords": ["gate count"], "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform"}
 {"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
 {"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.20011v1", "keywords": ["space-time volume"], "title": "PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation"}
+{"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
+{"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
+{"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.20597v1", "keywords": ["gate count"], "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform"}
+{"date": "2026-12-16", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
