@@ -1,10 +1,3 @@
-{"date": "2026-11-10", "topic": "散乱理論", "arxiv_id": "2611.11086v1", "keywords": ["cross section"], "title": "A reachability criterion for spectrally factorable SPDC in coupled waveguides without periodic poling"}
-{"date": "2026-11-10", "topic": "散乱理論", "arxiv_id": "2611.10944v1", "keywords": ["cross section"], "title": "Molecular Photoionization Spectra from Signed Dyson Orbitals and Anharmonic Nuclear Motion"}
-{"date": "2026-11-10", "topic": "散乱理論", "arxiv_id": "2611.10801v1", "keywords": ["cross section"], "title": "Trained, Frozen, or Absent: Identifying What a Quantum Layer Contributes to Cross-Sectional Equity Ranking"}
-{"date": "2026-11-10", "topic": "Berry位相", "arxiv_id": "2611.12514v1", "keywords": ["Berry phase"], "title": "Holonomy, Spectral Topology, and Detailed Balance in Classical and Open Quantum Systems"}
-{"date": "2026-11-10", "topic": "Berry位相", "arxiv_id": "2611.11420v1", "keywords": ["geometric phase"], "title": "Universal robust nonadiabatic geometric quantum computation with shortened composite pulses on superconducting circuits"}
-{"date": "2026-11-10", "topic": "Berry位相", "arxiv_id": "2611.10687v1", "keywords": ["geometric phase"], "title": "Hidden Coherence and Controlled Quasihole Motion in a Fermionic Laughlin State on a Superconducting Quantum Processor"}
-{"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
@@ -2993,6 +2986,13 @@
 {"date": "2026-12-17", "topic": "散乱理論", "arxiv_id": "2612.25486v1", "keywords": ["cross section"], "title": "Unbounded superradiance in string-inspired black holes"}
 {"date": "2026-12-17", "topic": "散乱理論", "arxiv_id": "2612.26690v1", "keywords": ["cross section"], "title": "FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference"}
 {"date": "2026-12-17", "topic": "Berry位相", "arxiv_id": "2612.26784v1", "keywords": ["geometric phase"], "title": "Geometric phases controlled by spatial indistinguishability"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.20597v1", "keywords": ["gate count"], "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
+{"date": "2026-12-17", "topic": "量子特異値変換", "arxiv_id": "2612.26590v1", "keywords": ["qubitization"], "title": "Locking Two-Way Distillable Entanglement and the Secret Key Rate with One Classical Bit"}
+{"date": "2026-12-17", "topic": "量子特異値変換", "arxiv_id": "2612.26147v1", "keywords": ["qubitization"], "title": "Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
