@@ -1,10 +1,6 @@
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
 {"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
-{"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
-{"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-10", "topic": "リソース推定", "arxiv_id": "2611.10351v1", "keywords": ["qubit count"], "title": "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors"}
 {"date": "2026-11-11", "topic": "量子位相推定", "arxiv_id": "2611.14214v1", "keywords": ["quantum phase estimation"], "title": "Classical phase unwrapping enables large-time-step unitary quantum Krylov subspace diagonalization"}
 {"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13154v1", "keywords": ["quantum singular value transformation", "quantum signal processing", "block encoding"], "title": "Rational quantum spectral filtering by repeat-until-success protocol"}
 {"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14398v1", "keywords": ["quantum signal processing", "qubitization", "block encoding"], "title": "Simulating closed- and open-system dynamics of Tavis--Cummings lattices on fault-tolerant quantum computers"}
@@ -2997,4 +2993,8 @@
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.20597v1", "keywords": ["gate count"], "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
+{"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
