@@ -1,9 +1,3 @@
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16456v1", "keywords": ["qubitization"], "title": "Learning Sparse Graph States with Local Pauli Measurements: Tight Nonadaptive Bounds and an Adaptive Separation"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16435v1", "keywords": ["qubitization"], "title": "Circuit-Level Analysis of Quantum Error Correction in Second-Generation Quantum Repeaters"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16398v1", "keywords": ["qubitization"], "title": "Loss of the quadratic speedup in Grover search under local and coherent noise"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16365v1", "keywords": ["qubitization"], "title": "Training quantum neural networks one job at a time"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16334v1", "keywords": ["qubitization"], "title": "Collective information backflow from a local population record: Identifiability and learning"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16271v1", "keywords": ["qubitization"], "title": "Hierarchical Decoding for Quantum Error Correction"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16229v1", "keywords": ["qubitization"], "title": "Infinite or indefinite: the query cost of simulating the quantum switch"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16115v1", "keywords": ["qubitization"], "title": "Phase Interference and Transverse Catalysts Govern the Noise Fragility of Long-Range Variational Quantum Circuits"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16080v1", "keywords": ["qubitization"], "title": "TGen-SQD: Physics-Informed Transferable Configuration Generator for Sample-Based Quantum Diagonalization"}
@@ -2986,6 +2980,12 @@
 {"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27356v1", "keywords": ["cross section"], "title": "Smoothing the Page Curve of Reflected Entropy"}
 {"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27337v1", "keywords": ["cross section"], "title": "Dark matter self-interactions from quantum forces"}
 {"date": "2026-12-18", "topic": "Berry位相", "arxiv_id": "2612.28118v1", "keywords": ["geometric phase"], "title": "Emergence of geometric phases in sequential weak measurements"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
 {"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
 {"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
 {"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
