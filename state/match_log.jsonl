@@ -1,100 +1,3 @@
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13154v1", "keywords": ["quantum singular value transformation", "quantum signal processing", "block encoding"], "title": "Rational quantum spectral filtering by repeat-until-success protocol"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14398v1", "keywords": ["quantum signal processing", "qubitization", "block encoding"], "title": "Simulating closed- and open-system dynamics of Tavis--Cummings lattices on fault-tolerant quantum computers"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14484v1", "keywords": ["qubitization"], "title": "Nonperturbative string dynamics in a (2+1)D lattice gauge theory on a superconducting quantum processor"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14422v1", "keywords": ["qubitization"], "title": "The energetic cost of loading classical data in quantum computers"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14391v1", "keywords": ["qubitization"], "title": "Implementing rapid reset of superconducting qubits with on-chip dissipation"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14368v1", "keywords": ["qubitization"], "title": "Invariance can prevent overfitting and shortcut learning in Quantum Neural Networks"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14358v1", "keywords": ["qubitization"], "title": "High-Speed Control of a Fluxonium Qubit via Picosecond Pulses from Josephson Digital Circuits"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14308v1", "keywords": ["qubitization"], "title": "Electrical Stark Tuning and In Situ Field Sensing of $V_{2}$ Silicon Vacancies in a 4H-SiC a-Plane Lateral pin-Diode"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14295v1", "keywords": ["qubitization"], "title": "Reading long-range information from a separable quantum record requires entangled measurements"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14214v1", "keywords": ["qubitization"], "title": "Classical phase unwrapping enables large-time-step unitary quantum Krylov subspace diagonalization"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14114v1", "keywords": ["qubitization"], "title": "Cross-Platform Benchmarking of GHZ-State Generation in Quantum Processors via Cloud Services"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14081v1", "keywords": ["qubitization"], "title": "Dynamical GKP codes"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14023v1", "keywords": ["qubitization"], "title": "PINNverse meets Jordan--Wigner: learning the Hamiltonian of long spin chains"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.14006v1", "keywords": ["qubitization"], "title": "Normalizing Flows for Classical Simulation of Quantum Circuits in Phase Space"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13998v1", "keywords": ["qubitization"], "title": "Pool-free, residual-triggered ansatz growth for variational imaginary-time evolution: when a fixed operator order beats adaptive screening"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13815v1", "keywords": ["qubitization"], "title": "Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13799v1", "keywords": ["qubitization"], "title": "Coherent Optical Readout of Neutral-Atom Qubits via Homodyne Detection of Resonant Fluorescence"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13755v1", "keywords": ["qubitization"], "title": "A Hardware-Trained Generative Quantum Eigensolver for Sample-Based Quantum Diagonalization of Organotin Hydroxides up to 70 Qubits"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13658v1", "keywords": ["qubitization"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13630v1", "keywords": ["qubitization"], "title": "Machine-learning decoders for fusion-based quantum computing in real time"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13625v1", "keywords": ["qubitization"], "title": "Packet-wise multi-hop quantum routing of hybrid quantum-classical packets"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13475v1", "keywords": ["qubitization"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13371v1", "keywords": ["qubitization"], "title": "Syndrome extraction for quantum LDPC codes in silicon: Distributed entanglement and mobile ancillas"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13315v1", "keywords": ["qubitization"], "title": "Early State Exclusion for $5\\times5$ Jacobi Matrices"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13301v1", "keywords": ["qubitization"], "title": "A Compiler for Fault Tolerant Quantum Computing"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13221v1", "keywords": ["qubitization"], "title": "Exceptional points in non-Markovian quantum-state diffusion: From coefficient dynamics to state signatures"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13175v1", "keywords": ["qubitization"], "title": "Quantized memory of measurement records near the light cone of quantum circuits"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13174v1", "keywords": ["qubitization"], "title": "How wide must an eavesdropper be? Leakage of a toric-code logical bit to a strip and the Nishimori point"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13156v1", "keywords": ["qubitization"], "title": "Long-range correlated quantum errors from diffuson-correlated dephasing"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13094v1", "keywords": ["qubitization"], "title": "Frustration-free control for quantum-state preparation: an exact first-passage theory"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13084v1", "keywords": ["qubitization"], "title": "Field-induced phase-matching in Josephson traveling wave parametric amplifiers"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.13079v1", "keywords": ["qubitization"], "title": "Quantum simulation of real-time bosonic dynamics with binary and unary position encodings on superconducting and trapped-ion processors"}
-{"date": "2026-11-11", "topic": "量子特異値変換", "arxiv_id": "2611.12985v1", "keywords": ["qubitization"], "title": "Parametric Proof-Carrying Compilation for Quantum Error-Correction"}
-{"date": "2026-11-11", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.14484v1", "keywords": ["Trotterization"], "title": "Nonperturbative string dynamics in a (2+1)D lattice gauge theory on a superconducting quantum processor"}
-{"date": "2026-11-11", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.13079v1", "keywords": ["product formula"], "title": "Quantum simulation of real-time bosonic dynamics with binary and unary position encodings on superconducting and trapped-ion processors"}
-{"date": "2026-11-11", "topic": "QSCI(SQD)", "arxiv_id": "2611.13755v1", "keywords": ["sample-based quantum diagonalization"], "title": "A Hardware-Trained Generative Quantum Eigensolver for Sample-Based Quantum Diagonalization of Organotin Hydroxides up to 70 Qubits"}
-{"date": "2026-11-11", "topic": "光量子コンピュータ", "arxiv_id": "2611.14044v1", "keywords": ["continuous variable quantum"], "title": "CV-TF-QKD"}
-{"date": "2026-11-11", "topic": "量子機械学習", "arxiv_id": "2611.13815v1", "keywords": ["quantum machine learning"], "title": "Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning"}
-{"date": "2026-11-11", "topic": "量子機械学習", "arxiv_id": "2611.13103v1", "keywords": ["quantum machine learning"], "title": "Which data samples matter when training a quantum model?"}
-{"date": "2026-11-11", "topic": "量子機械学習", "arxiv_id": "2611.14368v1", "keywords": ["quantum neural network"], "title": "Invariance can prevent overfitting and shortcut learning in Quantum Neural Networks"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.14484v1", "keywords": ["superconducting qubit", "quantum processor"], "title": "Nonperturbative string dynamics in a (2+1)D lattice gauge theory on a superconducting quantum processor"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.14391v1", "keywords": ["superconducting qubit", "quantum processor"], "title": "Implementing rapid reset of superconducting qubits with on-chip dissipation"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.13084v1", "keywords": ["superconducting qubit"], "title": "Field-induced phase-matching in Josephson traveling wave parametric amplifiers"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.14179v1", "keywords": ["quantum processor"], "title": "Quantum-Enhanced QSAR for DYRK1A: Evaluating Complementary and Utility QPU-Derived Molecular Representations"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.14114v1", "keywords": ["quantum processor"], "title": "Cross-Platform Benchmarking of GHZ-State Generation in Quantum Processors via Cloud Services"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.13796v1", "keywords": ["quantum processor"], "title": "Analog quantum approximate optimization algorithm for solving the weighted MaxCut problem on three-dimensional single-atom Rydberg array"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.13671v1", "keywords": ["quantum processor"], "title": "Quantum-Assisted Generative Anomaly Detection: A Dimension-Controlled Study of Latent Refinement"}
-{"date": "2026-11-11", "topic": "実機", "arxiv_id": "2611.13175v1", "keywords": ["quantum processor"], "title": "Quantized memory of measurement records near the light cone of quantum circuits"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.14391v1", "keywords": ["quantum error correction"], "title": "Implementing rapid reset of superconducting qubits with on-chip dissipation"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.14147v1", "keywords": ["quantum error correction"], "title": "Secure Information Flow in Quantum Programs"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.13111v1", "keywords": ["quantum error correction"], "title": "FusionQ: A Generic and Optimal Decoding Framework for Ultra-Low-Latency Quantum Error Correction"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.12985v1", "keywords": ["quantum error correction", "surface code"], "title": "Parametric Proof-Carrying Compilation for Quantum Error-Correction"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.13301v1", "keywords": ["magic state", "fault-tolerant quantum computation"], "title": "A Compiler for Fault Tolerant Quantum Computing"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.14398v1", "keywords": ["fault-tolerant quantum computation"], "title": "Simulating closed- and open-system dynamics of Tavis--Cummings lattices on fault-tolerant quantum computers"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.13630v1", "keywords": ["fault-tolerant quantum computation", "surface code"], "title": "Machine-learning decoders for fusion-based quantum computing in real time"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.13174v1", "keywords": ["fault-tolerant quantum computation"], "title": "How wide must an eavesdropper be? Leakage of a toric-code logical bit to a strip and the Nishimori point"}
-{"date": "2026-11-11", "topic": "誤り訂正・magic state", "arxiv_id": "2611.13098v1", "keywords": ["surface code"], "title": "Surface codes with coherent errors: optimal decoding and finite-size crossovers"}
-{"date": "2026-11-11", "topic": "qLDPC符号", "arxiv_id": "2611.13373v1", "keywords": ["quantum LDPC"], "title": "PriorTilt: Decoding quantum LDPC codes with sparse perturbations of belief propagation priors"}
-{"date": "2026-11-11", "topic": "qLDPC符号", "arxiv_id": "2611.13371v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Syndrome extraction for quantum LDPC codes in silicon: Distributed entanglement and mobile ancillas"}
-{"date": "2026-11-11", "topic": "qLDPC符号", "arxiv_id": "2611.13630v1", "keywords": ["low-density parity-check code"], "title": "Machine-learning decoders for fusion-based quantum computing in real time"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.14512v1", "keywords": ["scattering amplitude"], "title": "Solving the SU(2) BFSS model"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.14270v1", "keywords": ["scattering amplitude"], "title": "Reducing Massive Scattering Amplitudes to Normal Form"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.13953v1", "keywords": ["cross section"], "title": "Formation of superheavy elements 119 and 120 in the $^{50}$Ti+$^{249}$Bk and $^{50}$Ti+$^{249}$Cf reactions: dinuclear system dynamics, survival probability, and decay chains of the evaporation residues"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.13602v1", "keywords": ["cross section"], "title": "Nuclear medium and final state interaction effects in $η$ production induced by $ν_μ(\\barν_μ)$ at SBN and DUNE energies"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.13184v1", "keywords": ["cross section"], "title": "The KLN theorem meets collinear factorisation: Local Unitarity for hadronic cross-sections"}
-{"date": "2026-11-11", "topic": "散乱理論", "arxiv_id": "2611.13087v1", "keywords": ["cross section"], "title": "Comment to: \"Rewording Theoretical Predictions at Colliders with Vacuum Amplitudes\""}
-{"date": "2026-11-11", "topic": "Berry位相", "arxiv_id": "2611.13089v1", "keywords": ["Berry curvature"], "title": "Kinematic Quantum Geometry"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-11", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13658v1", "keywords": ["gate count"], "title": "An Efficient Quantum Algorithm for Preparing Uniform Superpositions over Arbitrary Integer Intervals"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.13475v1", "keywords": ["gate count"], "title": "Quantum-walk transport oracles and amplitude estimation of a scalar range statistic in proton therapy"}
-{"date": "2026-11-12", "topic": "リソース推定", "arxiv_id": "2611.11858v1", "keywords": ["gate count", "qubit count"], "title": "Rotational Encoding of Objective Functions for Quantum Optimization"}
-{"date": "2026-11-13", "topic": "量子位相推定", "arxiv_id": "2611.15076v1", "keywords": ["quantum phase estimation"], "title": "Scalable Compilation of Resource-Efficient Tapers for High-Confidence Quantum Phase Estimation"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.14629v1", "keywords": ["quantum signal processing", "qubitization"], "title": "Quantum Computing Enhanced Search for Wavelike Dark Matter"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.17322v1", "keywords": ["qubitization"], "title": "Ensemble phase transitions in measurement-unitary hybrid quantum circuits"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.17268v1", "keywords": ["qubitization"], "title": "Observation of Genuine Multi-Time Quantum Memory"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.17262v1", "keywords": ["qubitization"], "title": "Scalable Pauli propagation through $\\mathbb{F}_2$-linear partitioning"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.17216v1", "keywords": ["qubitization"], "title": "Explicit Absolutely Maximally Entangled states in dimensions twice a prime power"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.17056v1", "keywords": ["qubitization"], "title": "Noise robust super-Heisenberg scaling in time-dependent quantum sensing by subspace-twirled dynamical decoupling"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16940v1", "keywords": ["qubitization"], "title": "Communication Supremacy of a Qubit in Holevo Frenkel Weiner Scenario"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16921v1", "keywords": ["qubitization"], "title": "When can local unitaries generate a complete orthogonal basis?"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16751v1", "keywords": ["qubitization"], "title": "Reduced filtering using classical control hierarchy with linear optimality for continuous quantum error correction"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16607v1", "keywords": ["qubitization"], "title": "Beauty and charm jet identification with end-to-end training on a superconducting quantum processor"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.16595v1", "keywords": ["qubitization"], "title": "Gatemon qubits based on in-situ ternary InAsSb/Al nanowire Josephson junctions"}
@@ -2998,3 +2901,100 @@
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
 {"date": "2026-12-17", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
+{"date": "2026-12-18", "topic": "量子位相推定", "arxiv_id": "2612.29264v1", "keywords": ["quantum phase estimation"], "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28325v1", "keywords": ["quantum signal processing", "qubitization"], "title": "On Noise Robustness in Quantum Computational Sensing"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29440v1", "keywords": ["qubitization"], "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29389v1", "keywords": ["qubitization"], "title": "High-fidelity in-place preparation of logical states in qLDPC codes for universal computation"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29371v1", "keywords": ["qubitization"], "title": "The Thermodynamic Value of Prediction with Quantum Memory"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29370v1", "keywords": ["qubitization"], "title": "False vacuum decay near a tricritical point on quantum hardware"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29357v1", "keywords": ["qubitization"], "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29331v1", "keywords": ["qubitization"], "title": "Classification of quantum codes from symmetry and duality"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29320v1", "keywords": ["qubitization"], "title": "Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29316v1", "keywords": ["qubitization"], "title": "Optimal learning of quantum spin chains at any temperature"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29299v1", "keywords": ["qubitization"], "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29297v1", "keywords": ["qubitization"], "title": "The Quantum Limit for Learning a Fourier Component of Random Displacements"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29264v1", "keywords": ["qubitization"], "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29201v1", "keywords": ["qubitization"], "title": "Andreev Hole Spin Qubit"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29199v1", "keywords": ["qubitization"], "title": "Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29058v1", "keywords": ["qubitization"], "title": "Coherent-core simulation of interacting fermionic dynamics"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29044v1", "keywords": ["qubitization"], "title": "T center as an optical interface for gate-defined quantum dot spins in silicon"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29040v1", "keywords": ["qubitization"], "title": "CSS Floquet Codes in a Spin-Photon Hybrid Architecture"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28871v1", "keywords": ["qubitization"], "title": "Finite squeezing analysis of all-Gaussian universality with the Gottesman-Kitaev-Preskill code"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28782v1", "keywords": ["qubitization"], "title": "Perfect Quantum State Transfer from a Krylov-Space Perspective"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28728v1", "keywords": ["qubitization"], "title": "Efficient Symbolic Execution of Dynamic and Static Quantum Circuits in the Phase Domain"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28715v1", "keywords": ["qubitization"], "title": "ultsim: an ultra-fast simulator of stabilizer circuits with measurement, built on canonical ZX rewriting"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28659v1", "keywords": ["qubitization"], "title": "Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28634v1", "keywords": ["qubitization"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28570v1", "keywords": ["qubitization"], "title": "Revealing Entanglement Across Multiqubit Bipartitions with Two-Qubit Measurements"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28380v1", "keywords": ["qubitization"], "title": "Unstructured Random Circuits Form Unitary Designs Quickly"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28270v1", "keywords": ["qubitization"], "title": "Krylov-based Quantum Sampling for Combinatorial Optimization"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28247v1", "keywords": ["qubitization"], "title": "$SU(3)$ Concurrence for Two-Qutrit System"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28203v1", "keywords": ["qubitization"], "title": "Selective probabilistic perfect state transfer and realization of state-restoring operator"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28187v1", "keywords": ["qubitization"], "title": "A Common Probability Completion for Quantum Correlations, Steering, and Multipartite States"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28059v1", "keywords": ["qubitization"], "title": "Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.28012v1", "keywords": ["qubitization"], "title": "Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27778v1", "keywords": ["qubitization"], "title": "A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27660v1", "keywords": ["qubitization"], "title": "Common Access in Quantum Gray-Wyner Coding"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27536v1", "keywords": ["qubitization"], "title": "Application of gate-based quantum computing for site energy dispatch optimization"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27506v1", "keywords": ["qubitization"], "title": "Rapid Characterization of Junction Defect Density in Superconducting Qubits"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27455v1", "keywords": ["qubitization"], "title": "Graybox-Based Model Identification and Control of a Two-Qubit System"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27392v1", "keywords": ["qubitization"], "title": "Strong Andreev spin-photon coupling in planar germanium"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27389v1", "keywords": ["qubitization"], "title": "Open collective light-matter and phonon interactions on hybrid CV-DV quantum simulator"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27374v1", "keywords": ["qubitization"], "title": "Optimal multifunction estimation in quantum sensor networks"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27326v1", "keywords": ["qubitization"], "title": "Factoring on noisy quantum computers without mid-circuit fresh qubits"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27300v1", "keywords": ["qubitization"], "title": "EquaCert: Verifying Completeness Results for Quantum Circuits in Agda"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.29163v1", "keywords": ["block encoding"], "title": "Quantum Interior Point Methods for Second-Order Cone Optimization Problems"}
+{"date": "2026-12-18", "topic": "量子特異値変換", "arxiv_id": "2612.27477v1", "keywords": ["block encoding"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
+{"date": "2026-12-18", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2612.27936v1", "keywords": ["Trotterization"], "title": "Hamiltonian-Native Joint-Embedding Predictive Architectures"}
+{"date": "2026-12-18", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2612.27864v1", "keywords": ["Trotterization", "product formula"], "title": "Variational error-generator optimization of quantum simulation circuits"}
+{"date": "2026-12-18", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2612.27778v1", "keywords": ["Trotterization"], "title": "A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight"}
+{"date": "2026-12-18", "topic": "量子化学計算全般", "arxiv_id": "2612.29192v1", "keywords": ["quantum chemistry"], "title": "Event-chain Monte Carlo for path-integral quantum mechanics"}
+{"date": "2026-12-18", "topic": "量子化学計算全般", "arxiv_id": "2612.28723v1", "keywords": ["electronic structure"], "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics"}
+{"date": "2026-12-18", "topic": "量子化学計算全般", "arxiv_id": "2612.29425v1", "keywords": ["ground state energy"], "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations"}
+{"date": "2026-12-18", "topic": "量子化学計算全般", "arxiv_id": "2612.29264v1", "keywords": ["ground state energy"], "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search"}
+{"date": "2026-12-18", "topic": "素因数分解", "arxiv_id": "2612.28634v1", "keywords": ["Shor's algorithm"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-18", "topic": "光量子コンピュータ", "arxiv_id": "2612.29116v1", "keywords": ["photonic quantum computing", "measurement-based quantum computing"], "title": "Photonic cluster states across time and frequency"}
+{"date": "2026-12-18", "topic": "光量子コンピュータ", "arxiv_id": "2612.28800v1", "keywords": ["continuous variable quantum"], "title": "Moment nullity and isomoment states in continuous-variable quantum systems"}
+{"date": "2026-12-18", "topic": "量子機械学習", "arxiv_id": "2612.29116v1", "keywords": ["quantum machine learning"], "title": "Photonic cluster states across time and frequency"}
+{"date": "2026-12-18", "topic": "量子機械学習", "arxiv_id": "2612.27779v1", "keywords": ["quantum machine learning", "parameterized quantum circuit"], "title": "Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement"}
+{"date": "2026-12-18", "topic": "量子機械学習", "arxiv_id": "2612.28325v1", "keywords": ["quantum neural network"], "title": "On Noise Robustness in Quantum Computational Sensing"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.27506v1", "keywords": ["superconducting qubit"], "title": "Rapid Characterization of Junction Defect Density in Superconducting Qubits"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.29370v1", "keywords": ["quantum processor"], "title": "False vacuum decay near a tricritical point on quantum hardware"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.29320v1", "keywords": ["quantum processor"], "title": "Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.29058v1", "keywords": ["quantum processor"], "title": "Coherent-core simulation of interacting fermionic dynamics"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.28270v1", "keywords": ["quantum processor"], "title": "Krylov-based Quantum Sampling for Combinatorial Optimization"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.27936v1", "keywords": ["quantum processor"], "title": "Hamiltonian-Native Joint-Embedding Predictive Architectures"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.27778v1", "keywords": ["quantum processor"], "title": "A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight"}
+{"date": "2026-12-18", "topic": "実機", "arxiv_id": "2612.27773v1", "keywords": ["quantum processor"], "title": "Quantum Microwave Communication: A Survey"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29412v1", "keywords": ["quantum error correction", "surface code"], "title": "Information-Optimal Correlated Decoding of Quantum LDPC Codes"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29409v1", "keywords": ["quantum error correction"], "title": "The price of reversing unknown quantum noise"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29357v1", "keywords": ["quantum error correction"], "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29199v1", "keywords": ["quantum error correction", "fault-tolerant quantum computation"], "title": "Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.28871v1", "keywords": ["quantum error correction", "magic state"], "title": "Finite squeezing analysis of all-Gaussian universality with the Gottesman-Kitaev-Preskill code"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.28012v1", "keywords": ["magic state", "surface code"], "title": "Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29299v1", "keywords": ["fault-tolerant quantum computation"], "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29264v1", "keywords": ["fault-tolerant quantum computation"], "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.29440v1", "keywords": ["surface code"], "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes"}
+{"date": "2026-12-18", "topic": "誤り訂正・magic state", "arxiv_id": "2612.28191v1", "keywords": ["surface code"], "title": "Diting: Improved Correlated Matching with High Accuracy for Surface Codes"}
+{"date": "2026-12-18", "topic": "qLDPC符号", "arxiv_id": "2612.29412v1", "keywords": ["quantum LDPC"], "title": "Information-Optimal Correlated Decoding of Quantum LDPC Codes"}
+{"date": "2026-12-18", "topic": "qLDPC符号", "arxiv_id": "2612.29199v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier"}
+{"date": "2026-12-18", "topic": "qLDPC符号", "arxiv_id": "2612.29389v1", "keywords": ["qLDPC", "low-density parity-check code"], "title": "High-fidelity in-place preparation of logical states in qLDPC codes for universal computation"}
+{"date": "2026-12-18", "topic": "qLDPC符号", "arxiv_id": "2612.29357v1", "keywords": ["qLDPC"], "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes"}
+{"date": "2026-12-18", "topic": "qLDPC符号", "arxiv_id": "2612.28012v1", "keywords": ["low-density parity-check code"], "title": "Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.29286v1", "keywords": ["scattering amplitude"], "title": "The eight-derivative action of eleven-dimensional supergravity"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.29257v1", "keywords": ["scattering amplitude", "cross section"], "title": "Superradiance from Scattering Amplitudes"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27378v1", "keywords": ["scattering amplitude"], "title": "Four-Gluon Amplitudes in Global de Sitter Spacetime"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27340v1", "keywords": ["scattering amplitude"], "title": "On-shell Reorganization of Scalar EFT Renormalization"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.28025v1", "keywords": ["S-matrix"], "title": "The $α'$-expansion of tachyonic S-matrix elements"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.28810v1", "keywords": ["electron scattering"], "title": "Polarization-controlled transverse electron scattering in optical near fields"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27566v1", "keywords": ["electron scattering"], "title": "Energy-dependent vibrational frame transformation for a Jahn-Teller triatomic system: electron-$\\mathrm{H}_3^+$ collisions"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27376v1", "keywords": ["cross section"], "title": "Reflected Entropy in Random Tensor Networks IV: The Final Summit"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27356v1", "keywords": ["cross section"], "title": "Smoothing the Page Curve of Reflected Entropy"}
+{"date": "2026-12-18", "topic": "散乱理論", "arxiv_id": "2612.27337v1", "keywords": ["cross section"], "title": "Dark matter self-interactions from quantum forces"}
+{"date": "2026-12-18", "topic": "Berry位相", "arxiv_id": "2612.28118v1", "keywords": ["geometric phase"], "title": "Emergence of geometric phases in sequential weak measurements"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.23667v1", "keywords": ["gate count"], "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size"}
+{"date": "2026-12-18", "topic": "リソース推定", "arxiv_id": "2612.23715v1", "keywords": ["ti:logical qubits"], "title": "Single-ion logical qubit with strongly biased errors"}
