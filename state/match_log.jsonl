@@ -1,5 +1,3 @@
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15080v1", "keywords": ["qubitization"], "title": "Structure-Aware Quantum Circuit Equivalence Checking via Sparse Pauli Propagation"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15076v1", "keywords": ["qubitization"], "title": "Scalable Compilation of Resource-Efficient Tapers for High-Confidence Quantum Phase Estimation"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15057v1", "keywords": ["qubitization"], "title": "Sensing frequencies at the discrete Grover-Heisenberg limit using a single qubit"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15021v1", "keywords": ["qubitization"], "title": "Reducing TLS Losses in Superconducting Circuits Using Solid Neon"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15018v1", "keywords": ["qubitization"], "title": "Time- and Photon-Optimal Paths for the Preparation and Logical Flip of Gottesman-Kitaev-Preskill States"}
@@ -2997,4 +2995,6 @@
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.24440v1", "keywords": ["gate count"], "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces"}
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.24817v1", "keywords": ["resource estimation", "resource estimate", "T-count"], "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations"}
+{"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
