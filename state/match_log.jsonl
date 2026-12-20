@@ -1,5 +1,3 @@
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15057v1", "keywords": ["qubitization"], "title": "Sensing frequencies at the discrete Grover-Heisenberg limit using a single qubit"}
-{"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15021v1", "keywords": ["qubitization"], "title": "Reducing TLS Losses in Superconducting Circuits Using Solid Neon"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.15018v1", "keywords": ["qubitization"], "title": "Time- and Photon-Optimal Paths for the Preparation and Logical Flip of Gottesman-Kitaev-Preskill States"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.14986v1", "keywords": ["qubitization"], "title": "From optimization to construction: Expanding quantum measurement designs"}
 {"date": "2026-11-13", "topic": "量子特異値変換", "arxiv_id": "2611.14923v1", "keywords": ["qubitization"], "title": "Quantum CSS codes: Decoder-aware multiobjective design and bound-certified selection"}
@@ -2998,3 +2996,5 @@
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
 {"date": "2026-12-19", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-20", "topic": "リソース推定", "arxiv_id": "2612.27477v1", "keywords": ["resource estimation", "resource estimate", "T-count", "fault-tolerant cost"], "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates"}
+{"date": "2026-12-20", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
