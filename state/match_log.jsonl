@@ -12,11 +12,6 @@
 {"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.15794v1", "keywords": ["gate count"], "title": "On Multi-Constrained Path Finding utilizing Grover Search and Decoded Quantum Interferometry"}
 {"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.16607v1", "keywords": ["qubit count"], "title": "Beauty and charm jet identification with end-to-end training on a superconducting quantum processor"}
 {"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.15250v1", "keywords": ["qubit count"], "title": "Multi-head Quantum Neural Networks: Replacing Transformer Blocks with NISQ Modules inside a 30-Billion-Parameter LLM"}
-{"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.15000v1", "keywords": ["resource estimation", "resource estimate"], "title": "QSim-Arena: an evolving developer for quantum simulation advantage"}
-{"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.16115v1", "keywords": ["gate count"], "title": "Phase Interference and Transverse Catalysts Govern the Noise Fragility of Long-Range Variational Quantum Circuits"}
-{"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.15794v1", "keywords": ["gate count"], "title": "On Multi-Constrained Path Finding utilizing Grover Search and Decoded Quantum Interferometry"}
-{"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.16607v1", "keywords": ["qubit count"], "title": "Beauty and charm jet identification with end-to-end training on a superconducting quantum processor"}
-{"date": "2026-11-14", "topic": "リソース推定", "arxiv_id": "2611.15250v1", "keywords": ["qubit count"], "title": "Multi-head Quantum Neural Networks: Replacing Transformer Blocks with NISQ Modules inside a 30-Billion-Parameter LLM"}
 {"date": "2026-11-15", "topic": "リソース推定", "arxiv_id": "2611.16115v1", "keywords": ["gate count"], "title": "Phase Interference and Transverse Catalysts Govern the Noise Fragility of Long-Range Variational Quantum Circuits"}
 {"date": "2026-11-15", "topic": "リソース推定", "arxiv_id": "2611.15794v1", "keywords": ["gate count"], "title": "On Multi-Constrained Path Finding utilizing Grover Search and Decoded Quantum Interferometry"}
 {"date": "2026-11-15", "topic": "リソース推定", "arxiv_id": "2611.16607v1", "keywords": ["qubit count"], "title": "Beauty and charm jet identification with end-to-end training on a superconducting quantum processor"}
@@ -2996,5 +2991,10 @@
 {"date": "2026-12-21", "topic": "散乱理論", "arxiv_id": "2612.30190v1", "keywords": ["cross section"], "title": "Extended quantum diffusion approach to capture reactions with actinides"}
 {"date": "2026-12-21", "topic": "散乱理論", "arxiv_id": "2612.29834v1", "keywords": ["cross section"], "title": "Disentangling interference among ALP operators at the LHC with machine learning"}
 {"date": "2026-12-21", "topic": "Berry位相", "arxiv_id": "2612.31319v1", "keywords": ["Berry curvature"], "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States"}
+{"date": "2026-12-21", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
+{"date": "2026-12-21", "topic": "リソース推定", "arxiv_id": "2612.29543v1", "keywords": ["gate count"], "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware"}
+{"date": "2026-12-21", "topic": "量子特異値変換", "arxiv_id": "2612.30554v1", "keywords": ["qubitization"], "title": "Randomized Benchmarking as Environmental Memory Spectroscopy"}
+{"date": "2026-12-21", "topic": "量子特異値変換", "arxiv_id": "2612.30468v1", "keywords": ["qubitization"], "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM"}
+{"date": "2026-12-21", "topic": "量子特異値変換", "arxiv_id": "2612.29440v1", "keywords": ["qubitization"], "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes"}
 {"date": "2026-12-21", "topic": "リソース推定", "arxiv_id": "2612.28634v1", "keywords": ["Toffoli count", "qubit count", "ti:logical qubits"], "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots"}
 {"date": "2026-12-21", "topic": "リソース推定", "arxiv_id": "2612.29543v1", "keywords": ["gate count"], "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware"}
