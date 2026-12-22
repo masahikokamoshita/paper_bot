@@ -1,12 +1,3 @@
-{"date": "2026-11-17", "topic": "誤り訂正・magic state", "arxiv_id": "2611.18881v1", "keywords": ["fault-tolerant quantum computation"], "title": "Double-Randomized Quantum Singular Value Transformations For Early Fault-Tolerant Quantum Computers"}
-{"date": "2026-11-17", "topic": "qLDPC符号", "arxiv_id": "2611.21086v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Closing the loop on memory: accurate, shallow and transferable decoding of quantum LDPC codes"}
-{"date": "2026-11-17", "topic": "qLDPC符号", "arxiv_id": "2611.20410v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Rate-1/2 Quantum LDPC Codes for Multi-tier Superconducting Hardware"}
-{"date": "2026-11-17", "topic": "qLDPC符号", "arxiv_id": "2611.19715v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Proxima: Optimizing Syndrome Extraction Circuit Scheduling for Practical Quantum LDPC Codes"}
-{"date": "2026-11-17", "topic": "qLDPC符号", "arxiv_id": "2611.19130v1", "keywords": ["qLDPC", "low-density parity-check code"], "title": "Accurate qLDPC decoding under real-time constraints"}
-{"date": "2026-11-17", "topic": "qLDPC符号", "arxiv_id": "2611.21389v1", "keywords": ["low-density parity-check code"], "title": "Vanishing Relative Distance of Uniformly Random CSS LDPC Codes Built from Permutation Matrices"}
-{"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.21151v1", "keywords": ["scattering amplitude"], "title": "Fast computation of microscopic optical potentials: beyond existing capabilities"}
-{"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.21112v1", "keywords": ["scattering amplitude"], "title": "Global analysis of the $ρ$ resonance in lattice QCD"}
-{"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.18826v1", "keywords": ["S-matrix"], "title": "Schwarzschild scattering from CFT"}
 {"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.21609v1", "keywords": ["electron scattering"], "title": "Double quantum dots as dynamical impurities in one-dimensional transport"}
 {"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.21601v1", "keywords": ["cross section"], "title": "Open Heavy Flavor in Nuclear Collisions: From Lattice QCD to Observables"}
 {"date": "2026-11-17", "topic": "散乱理論", "arxiv_id": "2611.20762v1", "keywords": ["cross section"], "title": "Muon and Tau Anomalies and $Δα_{had}^{(5)} (M_Z^2)$ in the Standard Model"}
@@ -2998,3 +2989,12 @@
 {"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35013v1", "keywords": ["gate count"], "title": "Full-colour parton showers on a quantum computer"}
 {"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.32960v1", "keywords": ["gate count"], "title": "Rock-paper-scissors logic: chirality as a resource for physical computation"}
 {"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.31491v1", "keywords": ["qubit count"], "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35380v1", "keywords": ["resource estimation", "resource estimate"], "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35351v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.34038v1", "keywords": ["T-count"], "title": "Multi-GPU Acceleration of Large-Scale T-Count Optimization"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.34074v1", "keywords": ["Toffoli count"], "title": "Quantum linear solvers for the Poisson equation: from query counts to Toffoli costs of a physical observable"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35432v1", "keywords": ["gate count"], "title": "Approximate quantum Fourier transform with linear gate complexity"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35363v1", "keywords": ["gate count"], "title": "Local Connectivity in Quantum Generative Models: When Less Is Enough"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35036v1", "keywords": ["gate count"], "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.35013v1", "keywords": ["gate count"], "title": "Full-colour parton showers on a quantum computer"}
+{"date": "2026-12-22", "topic": "リソース推定", "arxiv_id": "2612.32960v1", "keywords": ["gate count"], "title": "Rock-paper-scissors logic: chirality as a resource for physical computation"}
