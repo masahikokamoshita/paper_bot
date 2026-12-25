@@ -1,19 +1,3 @@
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.27851v1", "keywords": ["gate count"], "title": "Tackling Many-Body Coulomb Singularity by Randomization"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.27640v1", "keywords": ["gate count"], "title": "Ancilla-Free Exact Dicke-State Synthesis with Optimal Size and Depth"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.26605v1", "keywords": ["gate count"], "title": "Fast, in-place, and ancilla-free quantum algorithms for integer multiplication and inversion"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.26371v1", "keywords": ["gate count"], "title": "Quantum Zeno Effect with a Superposed Measurement Schedule in Relational Time"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.26219v1", "keywords": ["gate count"], "title": "CAVQS: Context-Aware Variational Quantum Circuit Synthesis via Unitary Redistribution and Dynamic Reconstruction"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.27851v1", "keywords": ["gate count"], "title": "Tackling Many-Body Coulomb Singularity by Randomization"}
-{"date": "2026-11-23", "topic": "リソース推定", "arxiv_id": "2611.27640v1", "keywords": ["gate count"], "title": "Ancilla-Free Exact Dicke-State Synthesis with Optimal Size and Depth"}
-{"date": "2026-11-24", "topic": "リソース推定", "arxiv_id": "2611.27851v1", "keywords": ["gate count"], "title": "Tackling Many-Body Coulomb Singularity by Randomization"}
-{"date": "2026-11-24", "topic": "リソース推定", "arxiv_id": "2611.27640v1", "keywords": ["gate count"], "title": "Ancilla-Free Exact Dicke-State Synthesis with Optimal Size and Depth"}
-{"date": "2026-11-24", "topic": "量子位相推定", "arxiv_id": "2611.30028v1", "keywords": ["quantum phase estimation"], "title": "Quantum Amplitude Estimation for Ligand and Pose Index Retrieval"}
-{"date": "2026-11-24", "topic": "量子位相推定", "arxiv_id": "2611.30014v1", "keywords": ["quantum phase estimation"], "title": "Spin-adapted state preparation for quantum chemistry"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.31186v1", "keywords": ["qubitization"], "title": "Self-guided estimation of the stabilizer fidelity with single-copy Pauli measurements"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.31179v1", "keywords": ["qubitization"], "title": "Floquet spectra and parameter sensitivity of entanglement in the quantum kicked top"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.31158v1", "keywords": ["qubitization"], "title": "Reducing RSA-2048 Factoring Resources Below One Billion Toffolis via LLM-Driven Verifiable Quantum Compilation"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.31114v1", "keywords": ["qubitization"], "title": "Resilience of Entangling Gates to Spatiotemporally Correlated Noise"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.30972v1", "keywords": ["qubitization"], "title": "Solving the Traveling Salesman Problem Using Quantum Devices: QUBO and HOBO Formulations"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.30947v1", "keywords": ["qubitization"], "title": "Linear entanglement suffices for $f$-routing"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.30931v1", "keywords": ["qubitization"], "title": "Mitigating drift in spin-qubit control with calibration-insensitive pulses"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.30876v1", "keywords": ["qubitization"], "title": "Exponential advantage in quantum observation with one extra qubit"}
@@ -2992,6 +2976,22 @@
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.35363v1", "keywords": ["gate count"], "title": "Local Connectivity in Quantum Generative Models: When Less Is Enough"}
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.35036v1", "keywords": ["gate count"], "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization"}
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.35013v1", "keywords": ["gate count"], "title": "Full-colour parton showers on a quantum computer"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.37397v1", "keywords": ["qubit count"], "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.36032v1", "keywords": ["qubit count"], "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.39759v1", "keywords": ["space-time volume"], "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.38655v1", "keywords": ["T-count"], "title": "An Efficient Classical Algorithm for Computing Magic in Weighted Hypergraph States, with Applications to T-Count Estimation"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.36363v1", "keywords": ["T-count"], "title": "Quantum Addition with a Late-Arriving Carry: Trading Ancilla Width for Online T-Depth"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.40562v1", "keywords": ["gate count"], "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.39543v1", "keywords": ["gate count"], "title": "High-order unitary designs with optimal gate count and depth"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.38802v1", "keywords": ["gate count"], "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.37973v1", "keywords": ["gate count"], "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.37284v1", "keywords": ["gate count", "qubit count"], "title": "Efficient Quantum Hahn and Jacobi Transforms via Clebsch-Gordan Coupling"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.37065v1", "keywords": ["gate count"], "title": "Unitary Designs with Optimal Non-Clifford Resources and Depth"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.36330v1", "keywords": ["gate count"], "title": "Programmable quantum alternating minimization circuits for multiple learning objectives"}
+{"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.36062v1", "keywords": ["gate count"], "title": "QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions"}
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
 {"date": "2026-12-25", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
