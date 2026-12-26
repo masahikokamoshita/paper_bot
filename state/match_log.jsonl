@@ -1,14 +1,3 @@
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29571v1", "keywords": ["qubitization"], "title": "Non unitary and nonlinear quantum generative large model design and fast large-scale training without back propagation"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29556v1", "keywords": ["qubitization"], "title": "Differentiable collision-model control for multipartite state engineering: reachability, geometry, and preparation cost"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29516v1", "keywords": ["qubitization"], "title": "Interaction-Driven Photocurrent Enhancement in a Quantum Photocell with Opposite Transient and Steady-State Responses"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29384v1", "keywords": ["qubitization"], "title": "Optimizer or physics? Machine-learning surrogates for collision-based preparation of multipartite entangled quantum states"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29322v1", "keywords": ["qubitization"], "title": "Quantum coherence and entanglement of mixed states in relativistic settings"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29258v1", "keywords": ["qubitization"], "title": "Where to Hide the Traps: Robust Placement in Verifiable Blind Quantum Computation"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29134v1", "keywords": ["qubitization"], "title": "Undecidable quantum storage: no algorithm can tell from the noise rate whether a fixed circuit remembers"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.29019v1", "keywords": ["qubitization"], "title": "A Frequency-Learning Interpolation-Based Coordinate Descent Method to Optimize Parameterized Quantum Circuits on Quantum Hardware"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28958v1", "keywords": ["qubitization"], "title": "Systematically improvable semiclassical clustering for accurate and efficient quantum dynamics in large spin ensembles"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28749v1", "keywords": ["qubitization"], "title": "Sharp Purity Based Entropy Bounds and Machine Learning Assisted Entropy Estimation"}
-{"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28427v1", "keywords": ["qubitization"], "title": "Froq: Safe Speculative Execution on Live Quantum States for FTQC"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28353v1", "keywords": ["qubitization"], "title": "Tailored Magic States for Algorithmic Primitives"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28325v1", "keywords": ["qubitization"], "title": "Distant Bell States via Measured Spin Chain Dynamics"}
 {"date": "2026-11-24", "topic": "量子特異値変換", "arxiv_id": "2611.28219v1", "keywords": ["qubitization"], "title": "Foliated surface codes for optimal skip-gate leakage correction"}
@@ -2993,6 +2982,17 @@
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37973v1", "keywords": ["gate count"], "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors"}
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37284v1", "keywords": ["gate count", "qubit count"], "title": "Efficient Quantum Hahn and Jacobi Transforms via Clebsch-Gordan Coupling"}
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37065v1", "keywords": ["gate count"], "title": "Unitary Designs with Optimal Non-Clifford Resources and Depth"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37397v1", "keywords": ["qubit count"], "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.39759v1", "keywords": ["space-time volume"], "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.38655v1", "keywords": ["T-count"], "title": "An Efficient Classical Algorithm for Computing Magic in Weighted Hypergraph States, with Applications to T-Count Estimation"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.40562v1", "keywords": ["gate count"], "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.39543v1", "keywords": ["gate count"], "title": "High-order unitary designs with optimal gate count and depth"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.38802v1", "keywords": ["gate count"], "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37973v1", "keywords": ["gate count"], "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors"}
+{"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.37284v1", "keywords": ["gate count", "qubit count"], "title": "Efficient Quantum Hahn and Jacobi Transforms via Clebsch-Gordan Coupling"}
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
 {"date": "2026-12-26", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
