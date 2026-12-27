@@ -1,9 +1,3 @@
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.30421v1", "keywords": ["neutral atom array"], "title": "Confidence-Aware Discriminative Readout of Neutral-Atom Arrays"}
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.28219v1", "keywords": ["neutral atom array"], "title": "Foliated surface codes for optimal skip-gate leakage correction"}
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.31114v1", "keywords": ["quantum processor"], "title": "Resilience of Entangling Gates to Spatiotemporally Correlated Noise"}
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.30931v1", "keywords": ["quantum processor"], "title": "Mitigating drift in spin-qubit control with calibration-insensitive pulses"}
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.30368v1", "keywords": ["quantum processor"], "title": "Critical Topology: A New Perspective for Phase Transitions"}
-{"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.29583v1", "keywords": ["quantum processor"], "title": "Feed-Forward Dimension Control for High-Dimensional Quantum Key Distribution over Time-Varying Airborne Free-Space Links"}
 {"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.29488v1", "keywords": ["quantum processor"], "title": "Unveiling the Action of Randomized Compiling on Quantum States: A Geometric Perspective"}
 {"date": "2026-11-24", "topic": "実機", "arxiv_id": "2611.28427v1", "keywords": ["quantum processor"], "title": "Froq: Safe Speculative Execution on Live Quantum States for FTQC"}
 {"date": "2026-11-24", "topic": "誤り訂正・magic state", "arxiv_id": "2611.31224v1", "keywords": ["quantum error correction"], "title": "Small-world networks yield tunable quantum codes at short circuit depth"}
@@ -2994,6 +2988,12 @@
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.40562v1", "keywords": ["gate count"], "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers"}
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.39543v1", "keywords": ["gate count"], "title": "High-order unitary designs with optimal gate count and depth"}
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.38802v1", "keywords": ["gate count"], "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.39759v1", "keywords": ["space-time volume"], "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.40562v1", "keywords": ["gate count"], "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers"}
+{"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.39543v1", "keywords": ["gate count"], "title": "High-order unitary designs with optimal gate count and depth"}
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.41324v1", "keywords": ["qubit count"], "title": "Trading qubit count for runtime in fermionic quantum computation and simulation"}
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.40480v1", "keywords": ["qubit count"], "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding"}
 {"date": "2026-12-27", "topic": "リソース推定", "arxiv_id": "2612.39406v1", "keywords": ["qubit count"], "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs"}
