@@ -1,4 +1,3 @@
-{"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.31585v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count"], "title": "How Small Can a Single Shor Run Be? Limits and Constructions for secp256k1"}
 {"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.30014v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "fault-tolerant cost"], "title": "Spin-adapted state preparation for quantum chemistry"}
 {"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.29631v1", "keywords": ["gate count"], "title": "Direct quantum simulation of compressible Navier-Stokes flow via finite homotopy linearisation"}
 {"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.32560v1", "keywords": ["qubit count"], "title": "Quantum optimization beyond qubit count by low-energy subspace sampling"}
@@ -2997,4 +2996,5 @@
 {"date": "2026-12-29", "topic": "散乱理論", "arxiv_id": "2612.45394v1", "keywords": ["cross section"], "title": "Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei"}
 {"date": "2026-12-29", "topic": "散乱理論", "arxiv_id": "2612.45287v1", "keywords": ["cross section"], "title": "Sensitivity of transverse-momentum-differential radial-flow fluctuations to partonic scattering dynamics"}
 {"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.42357v1", "keywords": ["T-count"], "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$"}
+{"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
 {"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
