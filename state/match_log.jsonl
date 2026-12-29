@@ -1,22 +1,3 @@
-{"date": "2026-11-25", "topic": "量子特異値変換", "arxiv_id": "2611.31402v1", "keywords": ["block encoding"], "title": "A Constraint-Preserving Preconditioned Quantum Solver for Heterogeneous Brinkman Flo"}
-{"date": "2026-11-25", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.32895v1", "keywords": ["Trotterization"], "title": "Trotterized hybrid qubit-boson simulation of the Jaynes-Cummings-Hubbard model"}
-{"date": "2026-11-25", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.32497v1", "keywords": ["Trotterization"], "title": "When Randomness Hides Quantum Simulation Errors"}
-{"date": "2026-11-25", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.31749v1", "keywords": ["Trotterization"], "title": "Parton Physics in the Schwinger Model from Matrix Product States"}
-{"date": "2026-11-25", "topic": "量子化学計算全般", "arxiv_id": "2611.32236v1", "keywords": ["quantum chemistry"], "title": "Augmented Imaginary-Time Evolution of Neural Quantum States with Implicit Time Steps"}
-{"date": "2026-11-25", "topic": "量子化学計算全般", "arxiv_id": "2611.31432v1", "keywords": ["quantum chemistry"], "title": "Current-Dependent Meta-GGA and Local Hybrid Functionals for Relativistic NMR Shifts"}
-{"date": "2026-11-25", "topic": "量子化学計算全般", "arxiv_id": "2611.32851v1", "keywords": ["electronic structure"], "title": "Path-probability gradients for optimizing force fields against dynamical observables"}
-{"date": "2026-11-25", "topic": "量子化学計算全般", "arxiv_id": "2611.32459v1", "keywords": ["variational quantum eigensolver", "ground state energy"], "title": "Machine Learning-Based Quantum Error Mitigation for Bound-State Simulations"}
-{"date": "2026-11-25", "topic": "量子化学計算全般", "arxiv_id": "2611.32804v1", "keywords": ["ground state energy"], "title": "Exact solution of the Bose-Fermi mixture along the unnesting line"}
-{"date": "2026-11-25", "topic": "素因数分解", "arxiv_id": "2611.31585v1", "keywords": ["Shor's algorithm"], "title": "How Small Can a Single Shor Run Be? Limits and Constructions for secp256k1"}
-{"date": "2026-11-25", "topic": "光量子コンピュータ", "arxiv_id": "2611.32163v1", "keywords": ["measurement-based quantum computing"], "title": "Low-Degree Torus Approximations of the AND Function and $\\mathsf{ACC}^0$ Circuits"}
-{"date": "2026-11-25", "topic": "量子機械学習", "arxiv_id": "2611.32942v1", "keywords": ["quantum kernel"], "title": "Quantum kernels on breast data: concentration, surrogates, and two ways an advantage gets manufactured"}
-{"date": "2026-11-25", "topic": "実機", "arxiv_id": "2611.32388v1", "keywords": ["trapped-ion quantum", "quantum processor"], "title": "Thermal state preparation with shallow quantum circuits"}
-{"date": "2026-11-25", "topic": "実機", "arxiv_id": "2611.32923v1", "keywords": ["quantum processor"], "title": "Theory-Informed Quantum Error Mitigation for Shor Order Finding with Fourier Neural Operators"}
-{"date": "2026-11-25", "topic": "誤り訂正・magic state", "arxiv_id": "2611.31953v1", "keywords": ["magic state"], "title": "Schur saturation and the Clifford ceiling in qudit CSS codes"}
-{"date": "2026-11-25", "topic": "誤り訂正・magic state", "arxiv_id": "2611.31514v1", "keywords": ["fault-tolerant quantum computation"], "title": "Blueprint for DOE Quantum Supercomputing"}
-{"date": "2026-11-25", "topic": "散乱理論", "arxiv_id": "2611.32842v1", "keywords": ["S-matrix"], "title": "Perturbative unitarity bounds from qubit entanglement in scalar scattering and QED"}
-{"date": "2026-11-25", "topic": "散乱理論", "arxiv_id": "2611.31716v1", "keywords": ["cross section"], "title": "Electron versus positron impact ionization of inner shells of heavy atoms: distortion, exchange and relativistic effects"}
-{"date": "2026-11-25", "topic": "Berry位相", "arxiv_id": "2611.33121v1", "keywords": ["Berry phase"], "title": "Anomalies and the Berry Phase: From $π^0\\toγγ$ to the geometry of the fermion vacuum"}
 {"date": "2026-11-25", "topic": "Berry位相", "arxiv_id": "2611.31534v1", "keywords": ["geometric phase"], "title": "All-electronic geometric phase gate on Doppler-cooled trapped ions using an axial mode"}
 {"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.32805v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count"], "title": "Exploiting SU(2) Symmetry for Efficient Quantum State Preparation of Matrix Product States"}
 {"date": "2026-11-25", "topic": "リソース推定", "arxiv_id": "2611.31585v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count"], "title": "How Small Can a Single Shor Run Be? Limits and Constructions for secp256k1"}
@@ -2998,3 +2979,22 @@
 {"date": "2026-12-29", "topic": "散乱理論", "arxiv_id": "2612.43467v1", "keywords": ["cross section"], "title": "Scattering by gravitational cats"}
 {"date": "2026-12-29", "topic": "Berry位相", "arxiv_id": "2612.42048v1", "keywords": ["geometric phase"], "title": "Quantum Adiabatic Perturbation Theory for Open Quantum Systems"}
 {"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.42357v1", "keywords": ["T-count"], "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.45182v1", "keywords": ["qubitization"], "title": "Classical shadows from untrusted devices"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.45178v1", "keywords": ["qubitization"], "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44978v1", "keywords": ["qubitization"], "title": "Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44965v1", "keywords": ["qubitization"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44958v1", "keywords": ["qubitization"], "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44907v1", "keywords": ["qubitization"], "title": "Error Suppression by Frequency Separation in Perturbative Quantum Simulation"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44801v1", "keywords": ["qubitization"], "title": "Simulating quantum processors at both extremes of Feynman path spreading"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44731v1", "keywords": ["qubitization"], "title": "Globally optimal weak measurement and reversal for quantum teleportation under generalized amplitude damping"}
+{"date": "2026-12-29", "topic": "量子特異値変換", "arxiv_id": "2612.44697v1", "keywords": ["qubitization"], "title": "Exponential hierarchy of feed-forward rounds for single-qubit measurements"}
+{"date": "2026-12-29", "topic": "実機", "arxiv_id": "2612.44697v1", "keywords": ["superconducting qubit"], "title": "Exponential hierarchy of feed-forward rounds for single-qubit measurements"}
+{"date": "2026-12-29", "topic": "実機", "arxiv_id": "2612.45182v1", "keywords": ["quantum processor"], "title": "Classical shadows from untrusted devices"}
+{"date": "2026-12-29", "topic": "実機", "arxiv_id": "2612.44801v1", "keywords": ["quantum processor"], "title": "Simulating quantum processors at both extremes of Feynman path spreading"}
+{"date": "2026-12-29", "topic": "誤り訂正・magic state", "arxiv_id": "2612.44978v1", "keywords": ["quantum error correction"], "title": "Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems"}
+{"date": "2026-12-29", "topic": "誤り訂正・magic state", "arxiv_id": "2612.44965v1", "keywords": ["magic state", "surface code"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
+{"date": "2026-12-29", "topic": "qLDPC符号", "arxiv_id": "2612.45178v1", "keywords": ["quantum LDPC", "qLDPC"], "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication"}
+{"date": "2026-12-29", "topic": "qLDPC符号", "arxiv_id": "2612.44978v1", "keywords": ["qLDPC"], "title": "Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems"}
+{"date": "2026-12-29", "topic": "散乱理論", "arxiv_id": "2612.44990v1", "keywords": ["cross section"], "title": "A Cross-Section Continuous Second Law for Dynamical Black Holes in Effective Field Theory"}
+{"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.42357v1", "keywords": ["T-count"], "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$"}
+{"date": "2026-12-29", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
