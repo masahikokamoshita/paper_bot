@@ -1,8 +1,3 @@
-{"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.34889v1", "keywords": ["resource estimation", "resource estimate"], "title": "The Price of Quantum Advantage in Computational Chemistry"}
-{"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.34266v1", "keywords": ["resource estimation", "resource estimate"], "title": "Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation"}
-{"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.33454v1", "keywords": ["resource estimation", "resource estimate"], "title": "A Realistic End-to-End Runtime Crossover Estimation for Quantum-Enhanced Training of Large-Scale Machine Learning Models"}
-{"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.33413v1", "keywords": ["resource estimation", "resource estimate"], "title": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks"}
-{"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.32805v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count"], "title": "Exploiting SU(2) Symmetry for Efficient Quantum State Preparation of Matrix Product States"}
 {"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.31585v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count"], "title": "How Small Can a Single Shor Run Be? Limits and Constructions for secp256k1"}
 {"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.30014v1", "keywords": ["resource estimation", "resource estimate", "Toffoli count", "fault-tolerant cost"], "title": "Spin-adapted state preparation for quantum chemistry"}
 {"date": "2026-11-26", "topic": "リソース推定", "arxiv_id": "2611.34740v1", "keywords": ["T-count"], "title": "Unitary Synthesis with a Unary Tracker"}
@@ -2993,6 +2988,11 @@
 {"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.47138v1", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
 {"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
 {"date": "2026-12-30", "topic": "量子特異値変換", "arxiv_id": "2612.46996v1", "keywords": ["qubitization"], "title": "Quantum Networks in Time"}
+{"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
+{"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
+{"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.45847v1", "keywords": ["gate count"], "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations"}
+{"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.47138v1", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
+{"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
 {"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
 {"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
 {"date": "2026-12-30", "topic": "リソース推定", "arxiv_id": "2612.45847v1", "keywords": ["gate count"], "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations"}
