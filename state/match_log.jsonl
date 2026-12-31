@@ -1,12 +1,3 @@
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34740v1", "keywords": ["T-count"], "title": "Unitary Synthesis with a Unary Tracker"}
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34755v1", "keywords": ["qubit count"], "title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks"}
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34634v1", "keywords": ["qubit count"], "title": "LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search"}
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34889v1", "keywords": ["resource estimation", "resource estimate"], "title": "The Price of Quantum Advantage in Computational Chemistry"}
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34740v1", "keywords": ["T-count"], "title": "Unitary Synthesis with a Unary Tracker"}
-{"date": "2026-11-29", "topic": "リソース推定", "arxiv_id": "2611.34755v1", "keywords": ["qubit count"], "title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks"}
-{"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37950v1", "keywords": ["qubitization"], "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers"}
-{"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37926v1", "keywords": ["qubitization"], "title": "Facets and detection efficiency of prepare-and-measure correlations"}
-{"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37922v1", "keywords": ["qubitization"], "title": "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes"}
 {"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37887v1", "keywords": ["qubitization"], "title": "Product Formulae with Exponentially Improved Overhead"}
 {"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37862v1", "keywords": ["qubitization"], "title": "Modular linear-optics collision model for quantum readout"}
 {"date": "2026-11-30", "topic": "量子特異値変換", "arxiv_id": "2611.37807v1", "keywords": ["qubitization"], "title": "Perturbative Scalar Møller Scattering Simulation on an Ion-Trap Quantum Computer"}
@@ -2971,6 +2962,15 @@
 {"date": "2026-12-31", "topic": "散乱理論", "arxiv_id": "2612.47215v1", "keywords": ["electron scattering"], "title": "Phonon structure of low-lying $1^-$ states in semi-magic $^{50}$Ti"}
 {"date": "2026-12-31", "topic": "散乱理論", "arxiv_id": "2612.48373v1", "keywords": ["cross section"], "title": "Moments of the Compton Kernel Using the Boost Operator Approach"}
 {"date": "2026-12-31", "topic": "Berry位相", "arxiv_id": "2612.47369v1", "keywords": ["Berry phase"], "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.48234v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.48434v1", "keywords": ["T-count"], "title": "Theta-cache: Breaking the logarithmic T-count barrier with reusable catalysts"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.49029v1", "keywords": ["gate count"], "title": "When error detection beats error mitigation in Hamiltonian simulation"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.48436v1", "keywords": ["gate count"], "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.45847v1", "keywords": ["gate count"], "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.47138v2", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
+{"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
 {"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.48234v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco"}
 {"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
 {"date": "2026-12-31", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
