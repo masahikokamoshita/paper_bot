@@ -1,18 +1,3 @@
-{"date": "2026-12-01", "topic": "量子化学計算全般", "arxiv_id": "2611.39658v1", "keywords": ["electronic structure"], "title": "Explicitly orthogonal coupled cluster theory for ground and excited state intersections among any number of states"}
-{"date": "2026-12-01", "topic": "量子化学計算全般", "arxiv_id": "2611.38156v1", "keywords": ["ground state energy"], "title": "Nonperturbative ground-state energy from propagators for any interaction"}
-{"date": "2026-12-01", "topic": "光量子コンピュータ", "arxiv_id": "2611.39835v1", "keywords": ["boson sampling"], "title": "Quantum-inspired Large-Scale Calculations of Vibronic Spectra as Benchmarks for Gaussian Boson Sampling"}
-{"date": "2026-12-01", "topic": "実機", "arxiv_id": "2611.39023v1", "keywords": ["superconducting qubit"], "title": "Data-driven signal-idler discrimination for faster qubit readout with a traveling-wave parametric amplifier"}
-{"date": "2026-12-01", "topic": "実機", "arxiv_id": "2611.39835v1", "keywords": ["quantum processor"], "title": "Quantum-inspired Large-Scale Calculations of Vibronic Spectra as Benchmarks for Gaussian Boson Sampling"}
-{"date": "2026-12-01", "topic": "実機", "arxiv_id": "2611.38574v1", "keywords": ["quantum processor"], "title": "Quantum Information Scrambling in Liouvillian Skin Effects"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.39462v1", "keywords": ["quantum error correction"], "title": "Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.38642v1", "keywords": ["quantum error correction"], "title": "Logical entanglement deviation as a geometric diagnostic for quantum error correction"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.38636v1", "keywords": ["quantum error correction"], "title": "Modeling Noise Beyond Pauli Channels in Quantum Error Correction"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.38575v1", "keywords": ["quantum error correction"], "title": "Reinforcement Learning Control of Information Erasure in Quantum Error Correction"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.38233v1", "keywords": ["magic state", "fault-tolerant quantum computation"], "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.39364v1", "keywords": ["fault-tolerant quantum computation"], "title": "Homological classification of logical diagonal gates in the Clifford hierarchy"}
-{"date": "2026-12-01", "topic": "誤り訂正・magic state", "arxiv_id": "2611.38841v1", "keywords": ["surface code"], "title": "RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder"}
-{"date": "2026-12-01", "topic": "qLDPC符号", "arxiv_id": "2611.38841v1", "keywords": ["quantum LDPC"], "title": "RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder"}
-{"date": "2026-12-01", "topic": "散乱理論", "arxiv_id": "2611.38386v1", "keywords": ["S-matrix"], "title": "Causal set QFT from deformation quantisation"}
 {"date": "2026-12-01", "topic": "散乱理論", "arxiv_id": "2611.38145v1", "keywords": ["S-matrix"], "title": "Why S exists: the Haag-Ruelle theory"}
 {"date": "2026-12-01", "topic": "散乱理論", "arxiv_id": "2611.38527v1", "keywords": ["cross section"], "title": "Feasibility study of extracting orbital angular momentum from elastic dijet and dihadron production at the EIC"}
 {"date": "2026-12-01", "topic": "Berry位相", "arxiv_id": "2611.38346v1", "keywords": ["geometric phase"], "title": "Theorem for spin-1 photonic pairs and non-Abelian holonomy in Maxwell Hamiltonians"}
@@ -2983,6 +2968,21 @@
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.47138v2", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
 {"date": "2027-01-01", "topic": "量子特異値変換", "arxiv_id": "2612.49127v1", "keywords": ["qubitization"], "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.48234v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.50544v1", "keywords": ["T-count"], "title": "An exact T-count of 95 for an AlphaTensor-Quantum benchmark block"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.50206v1", "keywords": ["T-count", "gate count"], "title": "Unitary synthesis with optimal T and total gate counts"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.48434v1", "keywords": ["T-count"], "title": "Theta-cache: Breaking the logarithmic T-count barrier with reusable catalysts"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.50099v1", "keywords": ["gate count"], "title": "Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.49906v1", "keywords": ["gate count"], "title": "Look before you SWAP"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.49846v1", "keywords": ["gate count"], "title": "Partial Multi-Angle QAOA for Constrained Portfolio Optimization: Trade-off between Solution Quality and Training Cost"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.49806v1", "keywords": ["gate count"], "title": "Quantum Simulation of Nonlinear Klein--Gordon Dynamics: Digitization Systematics and Qubit-Register Circuits"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.49524v1", "keywords": ["gate count"], "title": "QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.49029v1", "keywords": ["gate count"], "title": "When error detection beats error mitigation in Hamiltonian simulation"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.48436v1", "keywords": ["gate count"], "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.45847v1", "keywords": ["gate count"], "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations"}
+{"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.47138v2", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.48234v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.47183v1", "keywords": ["resource estimation", "resource estimate", "gate count", "qubit count"], "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.46505v1", "keywords": ["resource estimation", "resource estimate"], "title": "No free lunch: what Willow's error-correction data teach about scaling"}
