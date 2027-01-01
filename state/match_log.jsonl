@@ -1,4 +1,3 @@
-{"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.39023v1", "keywords": ["qubitization"], "title": "Data-driven signal-idler discrimination for faster qubit readout with a traveling-wave parametric amplifier"}
 {"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.38880v1", "keywords": ["qubitization"], "title": "The QLASH - Should I Stay or Should I Grow? Syndrome-Adaptive Logical Bell-Pair Preparation"}
 {"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.38841v1", "keywords": ["qubitization"], "title": "RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder"}
 {"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.38642v1", "keywords": ["qubitization"], "title": "Logical entanglement deviation as a geometric diagnostic for quantum error correction"}
@@ -2998,3 +2997,4 @@
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.45847v1", "keywords": ["gate count"], "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.47138v2", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
 {"date": "2027-01-01", "topic": "リソース推定", "arxiv_id": "2612.44965v1", "keywords": ["fault-tolerant cost"], "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026"}
+{"date": "2027-01-01", "topic": "量子特異値変換", "arxiv_id": "2612.49127v1", "keywords": ["qubitization"], "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?"}
