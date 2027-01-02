@@ -1,14 +1,3 @@
-{"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.39896v1", "keywords": ["qubitization"], "title": "Integration Amplitude Loading as a General Primitive for Quantum Monte Carlo Integration in Finance"}
-{"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.39879v1", "keywords": ["qubitization"], "title": "Quantum Architecture Search for Quantum Convolutional Neural Networks Using Double Deep Q-Networks and Bayesian Optimization"}
-{"date": "2026-12-01", "topic": "量子特異値変換", "arxiv_id": "2611.41431v1", "keywords": ["block encoding"], "title": "Hamiltonian Property Testing via Block Encoding"}
-{"date": "2026-12-01", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.41812v1", "keywords": ["Hamiltonian simulation", "Trotterization", "product formula"], "title": "Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques"}
-{"date": "2026-12-01", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.41716v1", "keywords": ["Trotterization"], "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"}
-{"date": "2026-12-01", "topic": "ハミルトニアンシミュレーション", "arxiv_id": "2611.40503v1", "keywords": ["Trotterization", "product formula"], "title": "Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources"}
-{"date": "2026-12-01", "topic": "量子化学計算全般", "arxiv_id": "2611.41837v1", "keywords": ["quantum chemistry"], "title": "exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs"}
-{"date": "2026-12-01", "topic": "量子化学計算全般", "arxiv_id": "2611.40980v1", "keywords": ["quantum chemistry", "ground state energy"], "title": "Ground-state energy is always convex in the number of electrons for one dimensional systems"}
-{"date": "2026-12-01", "topic": "量子化学計算全般", "arxiv_id": "2611.41399v1", "keywords": ["molecular simulation"], "title": "Highly accurate first-principles models of molecular interactions"}
-{"date": "2026-12-01", "topic": "光量子コンピュータ", "arxiv_id": "2611.40456v1", "keywords": ["photonic quantum computing"], "title": "Efficient integrated quantum memory based on a waveguide cavity"}
-{"date": "2026-12-01", "topic": "光量子コンピュータ", "arxiv_id": "2611.40603v1", "keywords": ["continuous variable quantum"], "title": "Stationary points of sliced $\\mathcal W_1$ tomography with neural quantum states: finite and infinite width for networks of Gaussian units with trainable centers"}
 {"date": "2026-12-01", "topic": "光量子コンピュータ", "arxiv_id": "2611.40425v1", "keywords": ["measurement-based quantum computing"], "title": "High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains"}
 {"date": "2026-12-01", "topic": "量子機械学習", "arxiv_id": "2611.40982v1", "keywords": ["quantum neural network"], "title": "Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware"}
 {"date": "2026-12-01", "topic": "量子機械学習", "arxiv_id": "2611.39879v1", "keywords": ["parameterized quantum circuit"], "title": "Quantum Architecture Search for Quantum Convolutional Neural Networks Using Double Deep Q-Networks and Bayesian Optimization"}
@@ -2998,3 +2987,14 @@
 {"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49029v1", "keywords": ["gate count"], "title": "When error detection beats error mitigation in Hamiltonian simulation"}
 {"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.48436v1", "keywords": ["gate count"], "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations"}
 {"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.47138v2", "keywords": ["fault-tolerant cost"], "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.48234v1", "keywords": ["resource estimation", "resource estimate"], "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.50544v1", "keywords": ["T-count"], "title": "An exact T-count of 95 for an AlphaTensor-Quantum benchmark block"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.50206v1", "keywords": ["T-count", "gate count"], "title": "Unitary synthesis with optimal T and total gate counts"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.48434v1", "keywords": ["T-count"], "title": "Theta-cache: Breaking the logarithmic T-count barrier with reusable catalysts"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.50099v1", "keywords": ["gate count"], "title": "Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49906v1", "keywords": ["gate count"], "title": "Look before you SWAP"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49846v1", "keywords": ["gate count"], "title": "Partial Multi-Angle QAOA for Constrained Portfolio Optimization: Trade-off between Solution Quality and Training Cost"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49806v1", "keywords": ["gate count"], "title": "Quantum Simulation of Nonlinear Klein--Gordon Dynamics: Digitization Systematics and Qubit-Register Circuits"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49524v1", "keywords": ["gate count"], "title": "QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.49029v1", "keywords": ["gate count"], "title": "When error detection beats error mitigation in Hamiltonian simulation"}
+{"date": "2027-01-02", "topic": "リソース推定", "arxiv_id": "2612.48436v1", "keywords": ["gate count"], "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations"}
